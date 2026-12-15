@@ -1,0 +1,2449 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strategy Guides · Most Dishonorable</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#111418;color:#e6e6e6;margin:0;padding:24px;line-height:1.5}
+.wrap{max-width:1050px;margin:auto}
+a{color:#e67e22}
+.topnav{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 10px;font-size:14px}
+.topnav a{text-decoration:none}.topnav a.here{color:#fff;font-weight:600}
+h1{margin:6px 0 6px;font-size:26px}h1 .sub{font-size:14px;font-weight:400;color:#9aa3ad;margin-left:6px}
+h2{font-size:19px;margin:30px 0 10px;border-bottom:1px solid #2a3038;padding-bottom:6px}
+.sub{color:#9aa3ad}
+.picker{position:sticky;top:0;z-index:5;background:#111418;padding:10px 0;border-bottom:1px solid #2a3038;display:flex;flex-wrap:wrap;gap:6px}
+.pill{background:#262c35;color:#e6e6e6;border:1px solid #333b46;border-radius:999px;padding:5px 12px;font-size:13px;text-decoration:none}
+.pill:hover{border-color:#5a6575}.pill.on{background:#c0392b;border-color:#c0392b;color:#fff}
+.lead{font-size:16px;color:#f0f0f0;background:#1b2027;border-left:3px solid #c0392b;padding:10px 14px;border-radius:6px}
+.toc{font-size:13px;color:#9aa3ad;margin:8px 0 0}.toc a{color:#9aa3ad}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}
+th{text-align:left;color:#9aa3ad;font-weight:600;padding:6px 8px;border-bottom:1px solid #2a3038}
+td{padding:6px 8px;border-bottom:1px solid #1f242b;vertical-align:top}
+tr:hover td{background:#161b21}
+ol,ul{padding-left:22px}li{margin:3px 0}
+details.group{background:#1b2027;border-radius:10px;padding:4px 14px;margin:14px 0}
+details.group summary{cursor:pointer;padding:8px 0;font-weight:600}
+a.wh{color:inherit;text-decoration:underline dotted #5a6575;text-underline-offset:3px}
+a.wh:hover{color:#fff;text-decoration-color:#e67e22}
+.sources{color:#9aa3ad;font-size:13px;margin-top:28px}
+section{scroll-margin-top:70px}
+</style></head><body><div class="wrap">
+<div class="topnav"><a href="index.html">Mythic+ report</a><a href="deaths.html">Death Recap</a><a class="here" href="guides.html">Strategy Guides</a></div>
+<div class="sub">Season 2 +11 guides for our group · as of Dec 14, 2026 · ability, mob and boss names link to Wowhead</div>
+<div class="picker"><a class="pill" href="#murder-row" data-slug="murder-row">Murder Row</a><a class="pill" href="#den-of-nalorakk" data-slug="den-of-nalorakk">Den of Nalorakk</a><a class="pill" href="#ruby-life-pools" data-slug="ruby-life-pools">Ruby Life Pools</a><a class="pill" href="#temple-of-sethraliss" data-slug="temple-of-sethraliss">Temple of Sethraliss</a><a class="pill" href="#kings-rest" data-slug="kings-rest">Kings&#x27; Rest</a><a class="pill" href="#the-blinding-vale" data-slug="the-blinding-vale">The Blinding Vale</a><a class="pill" href="#voidscar-arena" data-slug="voidscar-arena">Voidscar Arena</a><a class="pill" href="#altar-of-fangs" data-slug="altar-of-fangs">Altar of Fangs</a></div>
+<details class="group"><summary>Our group: who brings what</summary><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Spec</th>
+<th>Brings</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Blood DK (tank)</td>
+<td>Lead kicker (Mind Freeze), Anti-Magic Shell, battle rez (Raise Ally)</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Priest (healer)</td>
+<td>Magic and disease dispel (Purify), purge (Dispel Magic)</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Ret Paladin</td>
+<td><strong>Only poison dispel</strong> (Cleanse Toxins), Blessing of Freedom, battle rez (Intercession)</td>
+</tr>
+<tr>
+<td>Jonart</td>
+<td>Arcane Mage</td>
+<td>Time Warp (Bloodlust), Spellsteal (purge), Counterspell</td>
+</tr>
+<tr>
+<td>Felstraw</td>
+<td>Demo Warlock</td>
+<td>Soulstone, Implosion for imp/add waves, Axe Toss</td>
+</tr>
+</tbody>
+</table>
+<p><strong>What we don't have:</strong> a curse dispel, a soothe (enrage removal), or a bleed cleanse. Plan defensives for those mechanics instead.</p></details>
+<article class="guide" id="g-murder-row" hidden><h1>Murder Row <span class="sub">+11 strategy guide · timer 34:00</span></h1><p class="lead">We have the time for a +11: our +8 and +9 runs finished in 28:20–28:40, but the +10 on Nov 6 took 32:55 with 11 deaths. The key is won or lost on three things: the opening pull, Zaen&#x27;s barrels, and Lithiel&#x27;s imps.</p><nav class="toc"><a href="#murder-row/overview">Overview</a> · <a href="#murder-row/route-and-pulls">Route and pulls</a> · <a href="#murder-row/interrupts-and-dispels">Interrupts and dispels</a> · <a href="#murder-row/boss-1-kystia-manaheart">Boss 1: Kystia Manaheart</a> · <a href="#murder-row/boss-2-zaen-bladesorrow">Boss 2: Zaen Bladesorrow</a> · <a href="#murder-row/boss-3-xathuux-the-annihilator">Boss 3: Xathuux the Annihilator</a> · <a href="#murder-row/boss-4-lithiel-cinderfury">Boss 4: Lithiel Cinderfury</a> · <a href="#murder-row/cheat-sheet">Cheat sheet</a></nav><section id="murder-row/overview"><h2>Overview</h2><ul>
+<li><strong>Timer:</strong> 34:00. <strong>Forces needed:</strong> 655.</li>
+<li><strong>Our best:</strong> +10 timed in 32:55 (Nov 6), 65 seconds to spare.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Where we died (+9 and up)</th>
+<th>Deaths</th>
+<th>What killed us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trash</td>
+<td>15</td>
+<td>Opening Street Sneak pack (Heartstop Poison), Demon Fly pack, Warehouse Workers</td>
+</tr>
+<tr>
+<td>Lithiel Cinderfury</td>
+<td>6</td>
+<td>Wild Imps' Felfire Burst on top of Searing Fel Flame (one wipe)</td>
+</tr>
+<tr>
+<td>Zaen Bladesorrow</td>
+<td>3</td>
+<td>Murder in a Row, Fel-Infused Freight</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Split times to beat</th>
+<th>+9 pace (Oct)</th>
+<th>+10 (Nov 6)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kystia dead</td>
+<td>7:30–8:30</td>
+<td>9:00</td>
+</tr>
+<tr>
+<td>Zaen dead</td>
+<td>12:10–14:00</td>
+<td>14:45</td>
+</tr>
+<tr>
+<td>Xathuux dead</td>
+<td>20:30–21:00</td>
+<td>21:50</td>
+</tr>
+<tr>
+<td>Lithiel dead</td>
+<td>27:40–28:25</td>
+<td>32:08</td>
+</tr>
+</tbody>
+</table></section><section id="murder-row/route-and-pulls"><h2>Route and pulls</h2><p>Pull 17 packs for 658 of 655 forces (100.5%). Import Method's route into Mythic Dungeon Tools: <a target="_blank" rel="noopener" href="https://wago.io/mWO70E5hA">wago.io/mWO70E5hA</a>, and check it ends at 100% (an Aug 18 change removed a pack before Xathuux). Grab the <strong>Fel Crystals</strong> first and trade them to the vendors for one-use buffs.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Pack</th>
+<th>Forces (total)</th>
+<th>Our notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2 Felwyrm, 2 Row Hooligan, 2 Felonious Mage, Bribed Guard, Bribed Captain</td>
+<td>82 (12.5%)</td>
+<td>Kill the Bribed Captain first. Kick every Fel Missiles. Menag: defensive early.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4 Felwyrm, 2 Felonious Mage, 2 Seductive Sayaad</td>
+<td>112 (17.1%)</td>
+<td>One kicker per Sayaad (Seduction).</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Felwyrm, 2 Row Hooligan, Felonious Mage, 4 Street Sneak</td>
+<td>138 (21.1%)</td>
+<td>Heartstop Poison on Menag: Grimravage cleanses. We've wiped on this pack twice.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>6 Felwyrm, 2 Row Hooligan, 2 Felonious Mage, Bribed Guard</td>
+<td>189 (28.9%)</td>
+<td>Shield Bash stacks: tank defensive.</td>
+</tr>
+<tr>
+<td>5</td>
+<td>5 Felwyrm, 4 Row Hooligan, 2 Felonious Mage, Massive Felwyrm, 2 Street Sneak</td>
+<td>238 (36.3%)</td>
+<td>Gunir dispels Corroding Spittle.</td>
+</tr>
+<tr>
+<td>—</td>
+<td><strong>Kystia Manaheart</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td>6 Warehouse Worker, 2 Keen Taskmaster</td>
+<td>264 (40.3%)</td>
+<td>Menag holds every Worker; Grimravage has died here 3 times (~10:20). Taskmasters first.</td>
+</tr>
+<tr>
+<td>—</td>
+<td><strong>Zaen Bladesorrow</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>9</td>
+<td>2 Unleashed Imp, Fel Invoker, 2 Wrathguard Flayer, Shivan Punisher</td>
+<td>310 (47.3%)</td>
+<td>Kick Fel Rage before it starts.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>2 Wrathguard Flayer, Corrupted Warlock, 8 Demon Fly</td>
+<td>353 (53.9%)</td>
+<td>Curse of Doom: stack in it or defensive.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>2 Fel Invoker, 8 Demon Fly, Shivan Punisher</td>
+<td>400 (61.1%)</td>
+<td>Kick Health Funnel. Focus the Punisher at 50%.</td>
+</tr>
+<tr>
+<td>12</td>
+<td>2 Trained Felhunter, Felmaster Lucsei</td>
+<td>440 (67.2%)</td>
+<td>Point Eye Beam away.</td>
+</tr>
+<tr>
+<td>—</td>
+<td><strong>Xathuux the Annihilator</strong></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>14</td>
+<td>6 Unleashed Imp, 2 Wrathguard Flayer, Defiled Golem</td>
+<td>497 (75.9%)</td>
+<td>Six Felfire Bursts: everyone kicks.</td>
+</tr>
+<tr>
+<td>15</td>
+<td>5 Unleashed Imp, 2 Trained Felhunter, Fel Invoker, 2 Wrathguard Flayer</td>
+<td>534 (81.5%)</td>
+<td>Imps first.</td>
+</tr>
+<tr>
+<td>16</td>
+<td>3 Trained Felhunter, Corrupted Warlock, Shivan Punisher</td>
+<td>599 (91.5%)</td>
+<td>Curse of Doom again.</td>
+</tr>
+<tr>
+<td>17</td>
+<td>2 Trained Felhunter, 2 Fel Invoker, Defiled Golem</td>
+<td>658 (100.5%)</td>
+<td>Dodge Fel Beam puddles.</td>
+</tr>
+<tr>
+<td>—</td>
+<td><strong>Lithiel Cinderfury</strong></td>
+<td></td>
+<td>Confirm 100% before pulling.</td>
+</tr>
+</tbody>
+</table></section><section id="murder-row/interrupts-and-dispels"><h2>Interrupts and dispels</h2><p>Our most-missed casts here are Fel Missiles (10 misses) and Lithiel's Chaos Bolt (7).</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Mob</th>
+<th>Cast</th>
+<th>Who kicks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Lithiel Cinderfury</td>
+<td>Chaos Bolt</td>
+<td>Rotation: Menag → Jonart → Grimravage → Felstraw</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Wrathguard Flayer</td>
+<td>Fel Rage</td>
+<td>Grimravage, backup Menag</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Unleashed Imp / Wild Imp</td>
+<td>Felfire Burst</td>
+<td>Everyone, closest imp</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Seductive Sayaad</td>
+<td>Seduction</td>
+<td>Jonart and Felstraw, one each</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Felonious Mage</td>
+<td>Fel Missiles</td>
+<td>Menag, backup Jonart</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Fel Invoker</td>
+<td>Health Funnel</td>
+<td>Jonart, backup Grimravage</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Kystia's Mirror Images</td>
+<td>Felstorm</td>
+<td>Everyone, plus stuns</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Debuff</th>
+<th>From</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Heartstop Poison</td>
+<td>Street Sneak, Zaen (Envenom)</td>
+<td>Grimravage (Cleanse Toxins)</td>
+</tr>
+<tr>
+<td>Corroding Spittle</td>
+<td>Nibbles, Massive Felwyrm</td>
+<td>Gunir</td>
+</tr>
+<tr>
+<td>Curse of Doom</td>
+<td>Corrupted Warlock</td>
+<td>No curse dispel: stack in it or defensive</td>
+</tr>
+</tbody>
+</table></section><section id="murder-row/boss-1-kystia-manaheart"><h2>Boss 1: Kystia Manaheart</h2><p>Ignore Kystia and kill Nibbles to 20%: that stuns Kystia for 20 seconds (Destabilized) and she takes 115% more damage. Time Warp and burn then.</p>
+<ol>
+<li>Everyone on Nibbles; Kystia's Felshield wastes damage.</li>
+<li>Kick or stun Felstorm on each of the 5 Mirror Images.</li>
+<li>Nibbles at 20%: Destabilized. Time Warp, all cooldowns on Kystia.</li>
+<li>Step out of Fel Nova every time.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Face Nibbles away (Fel Spray).</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Dispel Corroding Spittle. Cooldowns for Chaotic Burst.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Nibbles first, kick images, save cooldowns for Destabilized.</td>
+</tr>
+</tbody>
+</table></section><section id="murder-row/boss-2-zaen-bladesorrow"><h2>Boss 2: Zaen Bladesorrow</h2><p>Everyone needs their own barrel when Murder in a Row goes off. It has killed Jonart 3 times and Felstraw once.</p>
+<ol>
+<li>Same-Day Delivery drops freight barrels; dodge them, they become cover.</li>
+<li>At 100 energy, Murder in a Row: each player hides behind a <strong>different</strong> barrel.</li>
+<li>Fire Bomb: run it to the glowing Fel-Infused Freight to destroy it. Keep bombs off normal barrels.</li>
+<li>Killing Spree: big physical group damage; healer cooldown.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Tank near cover. Defensive on Envenom.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Cleanse Toxins on Menag after every Envenom.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldown for Killing Spree.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Pick your barrel before the cast ends. Handle bombs right away.</td>
+</tr>
+</tbody>
+</table></section><section id="murder-row/boss-3-xathuux-the-annihilator"><h2>Boss 3: Xathuux the Annihilator</h2><p>Our cleanest boss: one death on the +10. Kill each Legion Axe fast and spread for Infernal Crush.</p>
+<ol>
+<li>Tank on the edge, facing out (Legion Strike).</li>
+<li>Axe Toss target moves next to the boss; everyone kills the Legion Axe.</li>
+<li>Spread for Infernal Crush.</li>
+<li>Demonic Rage (15 sec): Menag kites slowly along the edge; DPS cooldowns; dodge Burning Steps.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Edge tanking. Defensive and slow kite in Demonic Rage.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldown for Demonic Rage overlaps.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Kill the axe right away. Cooldowns in Demonic Rage.</td>
+</tr>
+</tbody>
+</table></section><section id="murder-row/boss-4-lithiel-cinderfury"><h2>Boss 4: Lithiel Cinderfury</h2><p>Kill the Wild Imps before anything else and kick their Felfire Burst. On the +10 all five of us died in 23 seconds to imps plus Searing Fel Flame.</p>
+<ol>
+<li>Chaos Bolt: fixed kick rotation all fight.</li>
+<li>Fingers of Gul'dan: 4 players hit, 4 Wild Imps per impact. Stay close enough to cleave them together.</li>
+<li>Menag grabs the imps; everyone kicks Felfire Burst; Felstraw uses Implosion.</li>
+<li>Menag kites the unkillable Infernal away from the gateway exits.</li>
+<li>Demonic Gateway: wait for Malefic Wave to pass, then take the safe side. Kill adds before the wave touches them.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Imps and Vilefiend, kite the Infernal, call the gateway.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldown every Fingers of Gul'dan.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Chaos Bolt kicks 2–4, cleave imps.</td>
+</tr>
+</tbody>
+</table></section><section id="murder-row/cheat-sheet"><h2>Cheat sheet</h2><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensive on pull 1. Hold every Warehouse Worker. Face Nibbles and Xathuux away. Kite the Infernal; call the gateway.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Dispel Corroding Spittle. Cooldowns for Chaotic Burst, Killing Spree, Demonic Rage, every Fingers of Gul'dan.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Cleanse Toxins on Heartstop Poison. Kick Fel Rage. Stay off the Warehouse Workers. Chaos Bolt kick #3.</td>
+</tr>
+<tr>
+<td>Jonart</td>
+<td>Own barrel on Zaen. Kick Sayaad, Health Funnel, Chaos Bolt #2. Time Warp on Kystia's Destabilized.</td>
+</tr>
+<tr>
+<td>Felstraw</td>
+<td>Own barrel on Zaen. Kick Sayaad and Chaos Bolt #4. Implosion every imp wave.</td>
+</tr>
+</tbody>
+</table></section><p class="sources">Sources: <a href="https://www.method.gg/guides/dungeons/murder-row" target="_blank" rel="noopener">Method</a> · <a href="https://expcarry.com/wow-midnight-murder-row-mythic-plus-guide" target="_blank" rel="noopener">ExpCarry route</a> · <a href="https://www.icy-veins.com/wow/murder-row-dungeon-guide" target="_blank" rel="noopener">Icy Veins</a>. Deaths, kicks and split times are from our own combat logs.</p></article><article class="guide" id="g-den-of-nalorakk" hidden><h1>Den of Nalorakk <span class="sub">+11 strategy guide · timer 32:00</span></h1><p class="lead">We timed the +11 on Dec 12 in 30:28, but four of us died to Toxic Spores on Hoardmonger and Sentinel of Winter is our deadliest boss. Clean soaks and cleaner Frozen Tempest positioning are the difference between a +11 and a +12.</p><nav class="toc"><a href="#den-of-nalorakk/overview">Overview</a> · <a href="#den-of-nalorakk/route-and-pulls">Route and pulls</a> · <a href="#den-of-nalorakk/interrupts-and-dispels">Interrupts and dispels</a> · <a href="#den-of-nalorakk/boss-1-the-hoardmonger">Boss 1: The Hoardmonger</a> · <a href="#den-of-nalorakk/boss-2-sentinel-of-winter">Boss 2: Sentinel of Winter</a> · <a href="#den-of-nalorakk/boss-3-nalorakk">Boss 3: Nalorakk</a> · <a href="#den-of-nalorakk/cheat-sheet">Cheat sheet</a></nav><section id="den-of-nalorakk/overview"><h2>Overview</h2><ul>
+<li><strong>Timer:</strong> 32:00.</li>
+<li><strong>Our best:</strong> +11 timed in 30:28 (Dec 12).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Where we died (+9 and up, 6 runs)</th>
+<th>Deaths</th>
+<th>What killed us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trash</td>
+<td>18</td>
+<td>Avatar of Determination (Pulverize, Glacial Tomb), Territorial Matriarch pack, Terra Rumbler</td>
+</tr>
+<tr>
+<td>Sentinel of Winter</td>
+<td>18</td>
+<td>Frozen Tempest (8), Blizzard's Wrath (3); two wipes on Oct 7</td>
+</tr>
+<tr>
+<td>Nalorakk</td>
+<td>9</td>
+<td>Overwhelming Onslaught, Echoing Maul, Spectral Slash, Demoralizing Scream</td>
+</tr>
+<tr>
+<td>The Hoardmonger</td>
+<td>5</td>
+<td>Toxic Spores (4 on Dec 12)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Split times to beat (+11, Dec 12)</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hoardmonger dead</td>
+<td>9:27</td>
+</tr>
+<tr>
+<td>Sentinel dead</td>
+<td>19:45</td>
+</tr>
+<tr>
+<td>Nalorakk dead</td>
+<td>29:36</td>
+</tr>
+</tbody>
+</table></section><section id="den-of-nalorakk/route-and-pulls"><h2>Route and pulls</h2><p>Collect 6 Food Offerings (berry bushes, fish spots, a barrel of apples) to summon the Hoardmonger. Import Method's route into Mythic Dungeon Tools: <a target="_blank" rel="noopener" href="https://wago.io/b69_rKkRL">wago.io/b69_rKkRL</a>; guides warn that older percentage strings are stale after hotfixes, so check the final total in-game.</p>
+<ol>
+<li><strong>Hoardmonger section:</strong> Keen-Eyed Strikers (kick Scavenge near bushes), Earthwhisper Tenders, Thornclaw Gatherers, Territorial Matriarch. Bear-form druid or Midnight Alchemy can use Warding Incense for 5% Versatility.</li>
+<li><strong>Harsh Winds gauntlet:</strong> hide behind snow-free terrain. Snowworn Provisions halfway on the right give Rune of Anchoring (night elves, trolls, bear-form druids).</li>
+<li><strong>Sentinel section:</strong> Frostfangs, Terra Rumblers (focus while shielded), Frigid Maulers, Glacial Revenants, Avatar of Determination. Killing The Winter Squall stops Harsh Winds.</li>
+<li><strong>Nalorakk section:</strong> Stormbound Mystics, Ruthless Totemcallers, Grizzled Warbringer, Bonded Beasttamer, Loa Speaker Nanea.</li>
+</ol>
+<p><strong>Packs that have wiped us:</strong> the Territorial Matriarch / Keen-Eyed Striker pull around 10:20 (Dec 4: healer died first, then everyone), and the Avatar of Determination pull around 16:00 (Oct 4).</p></section><section id="den-of-nalorakk/interrupts-and-dispels"><h2>Interrupts and dispels</h2><p>Our most-missed casts here: Earthwhisper Tender (15 misses), Stormbound Mystic (10), Frigid Mauler (7), Loa Speaker Nanea (6).</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Mob</th>
+<th>Cast</th>
+<th>Who kicks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Earthwhisper Tender</td>
+<td>Healing Breeze</td>
+<td>Menag, backup Jonart; purge if it lands</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Frigid Mauler</td>
+<td>Frigid Roar</td>
+<td>Jonart, backup Grimravage</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Stormbound Mystic</td>
+<td>Arc Lightning</td>
+<td>Grimravage, backup Menag</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Fractured Shivercore (Sentinel adds)</td>
+<td>Winter's Shroud</td>
+<td>Everyone</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Keen-Eyed Striker</td>
+<td>Scavenge</td>
+<td>Spare kick, near bushes</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Loa Speaker Nanea</td>
+<td>Lightning Bolt</td>
+<td>Rotation; kill Volatile Totem at once</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Earthwhisper Tender / Mystic</td>
+<td>Earth Bolt, Lightning Bolt</td>
+<td>Spare kicks</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Debuff</th>
+<th>From</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Toxic Spores</td>
+<td>Hoardmonger mushrooms</td>
+<td>Grimravage (Cleanse Toxins)</td>
+</tr>
+<tr>
+<td>Glacial Torment</td>
+<td>Sentinel of Winter</td>
+<td>Gunir, fast</td>
+</tr>
+<tr>
+<td>Cryo Surge</td>
+<td>Glacial Revenant</td>
+<td>Gunir</td>
+</tr>
+<tr>
+<td>Insatiable Hunger</td>
+<td>Spirit of Hunger</td>
+<td>Curse: no dispel, use defensives</td>
+</tr>
+<tr>
+<td>Glacial Tomb</td>
+<td>Avatar of Determination</td>
+<td>Break it, or Blessing of Freedom</td>
+</tr>
+</tbody>
+</table></section><section id="den-of-nalorakk/boss-1-the-hoardmonger"><h2>Boss 1: The Hoardmonger</h2><p>Soak every mushroom and spread the soaks; missed mushrooms burst on all five of us. On Dec 12, two Putrid Bursts put spores on everyone and four of us died within 36 seconds.</p>
+<ol>
+<li>At 90%, 70% and 40% he runs to a pile (Resourceful Measures). Go <strong>meat → bone → mushroom</strong>.</li>
+<li>Meat pile: Ravenous Bellow becomes Hearty Bellow (knockback + DoT). Healer ready.</li>
+<li>Bone pile: Earthshatter Slam becomes Bonespike Slam. Step out of the impact.</li>
+<li>Mushroom pile: Rotten Mushrooms grow for 12 seconds. Soak each before it bursts; each soak stacks Toxic Spores.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Soak the most mushrooms, Anti-Magic Shell up.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Cleanse Toxins after every soak round, highest stacks first.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Ramp healing after each Resourceful Measures; cooldown for the Bellow after mushrooms.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>One mushroom each at most. Defensive for the Bellow.</td>
+</tr>
+</tbody>
+</table></section><section id="den-of-nalorakk/boss-2-sentinel-of-winter"><h2>Boss 2: Sentinel of Winter</h2><p>Frozen Tempest is our biggest killer in this dungeon (8 deaths). Tank the boss next to an add's snow pile so Tempest can't push us, and keep moving with the Raging Squalls.</p>
+<ol>
+<li>The floor is icy: you slide when you move.</li>
+<li>Stack to bait Raging Squall tornadoes into one spot, then rotate around the room.</li>
+<li>Shattering Frostspike: dodge the circles; kill the adds and kick their Winter's Shroud.</li>
+<li>Dead adds become snow piles that fire a Rimeshatter soak: one player soaks it.</li>
+<li>Frozen Tempest: ticking damage plus pushback. Stand by a snow pile.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Park the boss by a snow pile before Tempest.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Dispel Glacial Torment fast; cooldown for Frozen Tempest.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Adds, kicks on Winter's Shroud, one Rimeshatter soaker (Grimravage).</td>
+</tr>
+</tbody>
+</table></section><section id="den-of-nalorakk/boss-3-nalorakk"><h2>Boss 3: Nalorakk</h2><p>Drop Echoes together and keep Zul'jarra safe. Our Nalorakk deaths come from Spectral Slash near Echoes and from Demoralizing Scream when Zul'jarra gets hit.</p>
+<ol>
+<li>Echoing Maul marks 3 players; drop your Echo near the others, away from allies.</li>
+<li>Stay out of Echoes' Spectral Slash range.</li>
+<li>Overwhelming Onslaught: Zul'jarra jumps behind the tank and shields. Everyone stands behind the shield. 3 big hits; tank runs back for the Forceful Slam soak.</li>
+<li>Fury of the War God: form a wall around Zul'jarra to block charging Echoes.</li>
+<li>If Zul'jarra is hit, she casts Demoralizing Scream on the group. Don't let it happen.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Back away from Echoes. Soak Forceful Slam.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldown on each Overwhelming Onslaught.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Clean Echo drops, wall up during Fury of the War God.</td>
+</tr>
+</tbody>
+</table></section><section id="den-of-nalorakk/cheat-sheet"><h2>Cheat sheet</h2><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Meat → bone → mushroom piles. Soak the most mushrooms (AMS). Park Sentinel by a snow pile. Back away from Echoes.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Dispel Glacial Torment fast. Cooldowns: Bellow after mushrooms, Frozen Tempest, Overwhelming Onslaught.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Cleanse Toxins after every mushroom round. Kick Arc Lightning. Rimeshatter soaker.</td>
+</tr>
+<tr>
+<td>Jonart</td>
+<td>Kick Frigid Roar and Healing Breeze backup. One mushroom max.</td>
+</tr>
+<tr>
+<td>Felstraw</td>
+<td>Spare kicks on Earth Bolt / Lightning Bolt. One mushroom max. Wall up for Fury of the War God.</td>
+</tr>
+</tbody>
+</table></section><p class="sources">Sources: <a href="https://www.method.gg/guides/dungeons/den-of-nalorakk" target="_blank" rel="noopener">Method</a> · <a href="https://expcarry.com/wow-midnight-den-of-nalorakk-mythic-plus-guide" target="_blank" rel="noopener">ExpCarry</a> · <a href="https://www.icy-veins.com/wow/den-of-nalorakk-dungeon-guide" target="_blank" rel="noopener">Icy Veins</a>. Deaths, kicks and split times are from our own combat logs.</p></article><article class="guide" id="g-ruby-life-pools" hidden><h1>Ruby Life Pools <span class="sub">+11 strategy guide · timer 28:00</span></h1><p class="lead">Ruby is a trash dungeon for us: 101 of our 113 deaths at +9 and up happened on trash. The opening pull has wiped us in 3 of our last 6 runs. Split the opener, kick the casters, and the +11 times easily (our best is 23:43).</p><nav class="toc"><a href="#ruby-life-pools/overview">Overview</a> · <a href="#ruby-life-pools/route-and-pulls">Route and pulls</a> · <a href="#ruby-life-pools/interrupts-and-dispels">Interrupts and dispels</a> · <a href="#ruby-life-pools/boss-1-melidrussa-chillworn">Boss 1: Melidrussa Chillworn</a> · <a href="#ruby-life-pools/boss-2-kokia-blazehoof">Boss 2: Kokia Blazehoof</a> · <a href="#ruby-life-pools/boss-3-kyrakka-and-erkhart-stormvein">Boss 3: Kyrakka and Erkhart Stormvein</a> · <a href="#ruby-life-pools/cheat-sheet">Cheat sheet</a></nav><section id="ruby-life-pools/overview"><h2>Overview</h2><ul>
+<li><strong>Timer:</strong> 28:00.</li>
+<li><strong>Our best:</strong> +11 timed in 23:43 (Nov 30, second run).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Where we died (+9 and up, 9 runs)</th>
+<th>Deaths</th>
+<th>What killed us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trash</td>
+<td>101</td>
+<td>Opening Juggernaut/Earthshaper pull, Flaming Barrage (11), Blazebound Destroyers, Storm Warriors</td>
+</tr>
+<tr>
+<td>Kokia Blazehoof</td>
+<td>9</td>
+<td>Inferno and Burnout (Blazebound Firestorm), Molten Boulder</td>
+</tr>
+<tr>
+<td>Kyrakka and Erkhart</td>
+<td>2</td>
+<td>Roaring Firebreath</td>
+</tr>
+<tr>
+<td>Melidrussa Chillworn</td>
+<td>1</td>
+<td>Infused Whelp melee</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Split times to beat (+11, Nov 30)</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Melidrussa dead</td>
+<td>6:27</td>
+</tr>
+<tr>
+<td>Kokia dead</td>
+<td>17:17</td>
+</tr>
+<tr>
+<td>Kyrakka and Erkhart dead</td>
+<td>23:11</td>
+</tr>
+</tbody>
+</table></section><section id="ruby-life-pools/route-and-pulls"><h2>Route and pulls</h2><p>Import a current route into Mythic Dungeon Tools and check the final total in-game. The dungeon has three parts: the lower pools, the upper chamber and the final platform.</p>
+<ol>
+<li><strong>Lower pools to Melidrussa:</strong> Primal Juggernauts, Deepstone Earthshapers, Earthbound Guardians, Flashfrost Chillweavers. Avoid Dragon Eggs (Infused Whelps). Defier Draghar mini-boss.</li>
+<li><strong>Upper chamber to Kokia:</strong> kill the 4 Blazebound Destroyers to open Kokia. Primalist Cinderweavers, Flamedancers, Ashseer Flamelashers, Flamegullet mini-boss.</li>
+<li><strong>Final platform:</strong> Storm Warriors, Tempest Channelers, Primal Thunderclouds, Thunderhead, High Channeler Ryvati.</li>
+</ol>
+<p><strong>Our opening-pull problem:</strong> on Nov 16, Nov 30 and Dec 4 the first pull (Primal Juggernaut + Deepstone Earthshapers + Earthbound Guardian) killed Menag and then everyone, 4–8 deaths each time. <strong>Pull the Juggernaut separately</strong>, with a defensive on each Crushing Smash.</p>
+<p><strong>Other packs that have wiped us:</strong> the Blazebound Destroyer packs around 9:30–10:00 (Oct 12), the Storm Warrior / Ashseer pull around 18:20 (Nov 6), and the Thundercloud / High Channeler Ryvati area around 24:00–29:00.</p></section><section id="ruby-life-pools/interrupts-and-dispels"><h2>Interrupts and dispels</h2><p>This dungeon has the most kicks of any we run, and the most misses: Primalist Cinderweaver (38 misses), Blazebound Firestorm (26), Flashfrost Chillweaver (22), Blazebound Destroyer (21), Melidrussa (20), Tempest Channeler (16).</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Mob</th>
+<th>Cast</th>
+<th>Who kicks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Flashfrost Chillweaver</td>
+<td>Ice Shield (channel)</td>
+<td>Jonart, backup Menag</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Blazebound Firestorm (Kokia)</td>
+<td>Roaring Blaze / Blaze Volley</td>
+<td>Rotation: Menag → Grimravage → Jonart</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Primalist Cinderweaver</td>
+<td>Cinderbolt</td>
+<td>Grimravage, backup Felstraw</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Melidrussa Chillworn</td>
+<td>Frigid Shard</td>
+<td>Rotation</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Tempest Channeler</td>
+<td>Thunderbolt</td>
+<td>Jonart</td>
+</tr>
+<tr>
+<td>2</td>
+<td>High Channeler Ryvati</td>
+<td>Shock Blast</td>
+<td>Menag, backup Grimravage</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Flashfrost Chillweaver</td>
+<td>Icebolt</td>
+<td>Spare kicks</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Flame Channeler</td>
+<td>Flashfire</td>
+<td>Spare kicks</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Primalist Flamedancer</td>
+<td>Flame Dance</td>
+<td>Can't be kicked: stun it</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Debuff</th>
+<th>From</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stormslam (Nature damage taken +100%)</td>
+<td>Erkhart</td>
+<td>Gunir, after every Stormslam</td>
+</tr>
+<tr>
+<td>Rolling Thunder</td>
+<td>Thunderhead</td>
+<td>Gunir dispels one, let the other expire</td>
+</tr>
+<tr>
+<td>Tempest Barrier</td>
+<td>Primal Thundercloud</td>
+<td>Purge: Jonart (Spellsteal) or Gunir</td>
+</tr>
+</tbody>
+</table></section><section id="ruby-life-pools/boss-1-melidrussa-chillworn"><h2>Boss 1: Melidrussa Chillworn</h2><p>Kill the whelps fast and kick Frigid Shard. We rarely die here; the risk is missed kicks (20 Frigid Shard misses).</p>
+<ol>
+<li>Hailbombs leave permanent ice blocks: group them together.</li>
+<li>Chillstorm targets a player and pushes back on explosion; stay away from old ice blocks.</li>
+<li>Awaken Whelps: Menag grabs them and stacks them on the boss; cleave them and break Frost Overload.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Gather whelps on the boss. Call Frigid Shard kicks.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldown for Chillstorm and Frost Overload.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Kick Frigid Shard, cleave whelps.</td>
+</tr>
+</tbody>
+</table></section><section id="ruby-life-pools/boss-2-kokia-blazehoof"><h2>Boss 2: Kokia Blazehoof</h2><p>Kill the Blazebound Firestorm the moment it spawns and leave melee before it dies. Inferno and Burnout from the Firestorm caused 6 of our 9 deaths here.</p>
+<ol>
+<li>Ritual of Blazebinding: move away from the hit; if targeted, drop it near the boss.</li>
+<li>Firestorm spawns: everyone swaps, kick Roaring Blaze.</li>
+<li>Firestorm dying: get out of Burnout range.</li>
+<li>Dodge Scorched Earth patches and Molten Boulder (3-second stun).</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Pull Kokia onto the Firestorm for cleave. Mitigation for Searing Blows.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldowns for Inferno (unavoidable).</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Firestorm first, kicks, step out before it dies.</td>
+</tr>
+</tbody>
+</table></section><section id="ruby-life-pools/boss-3-kyrakka-and-erkhart-stormvein"><h2>Boss 3: Kyrakka and Erkhart Stormvein</h2><p>Dodge Roaring Firebreath and dispel Stormslam off Menag. Both of our deaths here were Roaring Firebreath.</p>
+<ol>
+<li>Phase 1: damage Kyrakka while she's on the ground; she Inferno Spits players.</li>
+<li>Kyrakka joins at 50% of Erkhart's health.</li>
+<li>Interrupting Cloudburst: stop casting at the end of it so you don't get locked.</li>
+<li>Winds of Change: AoE with pushback.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Move Erkhart near Kyrakka during Firebreath for cleave.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Dispel Stormslam every time; top Inferno Spit targets.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Watch the breath, stop casting at the end of Cloudburst.</td>
+</tr>
+</tbody>
+</table></section><section id="ruby-life-pools/cheat-sheet"><h2>Cheat sheet</h2><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Pull the Juggernaut alone; defensive on every Crushing Smash. Whelps onto Melidrussa. Kokia onto the Firestorm.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Dispel Stormslam every time. Cooldowns for Inferno and Chillstorm.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Kick Cinderbolt. Firestorm kick rotation #2. Leave melee before the Firestorm dies (Burnout).</td>
+</tr>
+<tr>
+<td>Jonart</td>
+<td>Stop every Ice Shield. Kick Thunderbolt. Spellsteal Tempest Barrier.</td>
+</tr>
+<tr>
+<td>Felstraw</td>
+<td>Backup Cinderbolt kicker. Stun Flame Dance. Watch Flaming Barrage.</td>
+</tr>
+</tbody>
+</table></section><p class="sources">Sources: <a href="https://www.icy-veins.com/wow/ruby-life-pools-dungeon-guide" target="_blank" rel="noopener">Icy Veins</a> · <a href="https://expcarry.com/wow-ruby-life-pools-mythic-plus-guide" target="_blank" rel="noopener">ExpCarry</a>. Deaths, kicks and split times are from our own combat logs.</p></article><article class="guide" id="g-temple-of-sethraliss" hidden><h1>Temple of Sethraliss <span class="sub">+11 strategy guide · timer 32:00</span></h1><p class="lead">Temple of Sethraliss has the most boss deaths of any dungeon we run (53 at +9 and up), led by the reworked Avatar of Sethraliss. We also miss Temple Disruptor&#x27;s Essence Disruption more than any other kick: 52 times.</p><nav class="toc"><a href="#temple-of-sethraliss/overview">Overview</a> · <a href="#temple-of-sethraliss/route-and-pulls">Route and pulls</a> · <a href="#temple-of-sethraliss/interrupts-and-dispels">Interrupts and dispels</a> · <a href="#temple-of-sethraliss/boss-1-adderis-and-aspix">Boss 1: Adderis and Aspix</a> · <a href="#temple-of-sethraliss/boss-2-merektha">Boss 2: Merektha</a> · <a href="#temple-of-sethraliss/boss-3-galvazzt">Boss 3: Galvazzt</a> · <a href="#temple-of-sethraliss/boss-4-avatar-of-sethraliss">Boss 4: Avatar of Sethraliss</a> · <a href="#temple-of-sethraliss/cheat-sheet">Cheat sheet</a></nav><section id="temple-of-sethraliss/overview"><h2>Overview</h2><ul>
+<li><strong>Timer:</strong> 32:00 (some guides list 33; our runs match 32).</li>
+<li><strong>Our best:</strong> +11 timed in 30:28 (Nov 13).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Where we died (+9 and up, 8 runs)</th>
+<th>Deaths</th>
+<th>What killed us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trash</td>
+<td>42</td>
+<td>Orb Watcher Caustic Stomp, Sandswept Marksman Volley, Arrow Barrage, Poisonous Vipers</td>
+</tr>
+<tr>
+<td>Avatar of Sethraliss</td>
+<td>23</td>
+<td>Corruption Burst from Lifeforce (8), Latent Hex, Unstable Corruption</td>
+</tr>
+<tr>
+<td>Galvazzt</td>
+<td>12</td>
+<td>Induction Field (4), Consume Charge (4)</td>
+</tr>
+<tr>
+<td>Merektha</td>
+<td>11</td>
+<td>Burrowquake, Burrow</td>
+</tr>
+<tr>
+<td>Adderis and Aspix</td>
+<td>7</td>
+<td>Thunder and Lightning</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Split times to beat (+11, Nov 13)</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Adderis and Aspix dead</td>
+<td>5:48</td>
+</tr>
+<tr>
+<td>Merektha dead</td>
+<td>15:43</td>
+</tr>
+<tr>
+<td>Galvazzt dead</td>
+<td>21:49</td>
+</tr>
+<tr>
+<td>Avatar dead</td>
+<td>30:16</td>
+</tr>
+</tbody>
+</table></section><section id="temple-of-sethraliss/route-and-pulls"><h2>Route and pulls</h2><p>Import Method's route into Mythic Dungeon Tools: <a target="_blank" rel="noopener" href="https://wago.io/1pqM1h0ez">wago.io/1pqM1h0ez</a>. The layout is a straight line; you'll need some extra trash beyond the shortest path.</p>
+<ol>
+<li><strong>Opening to Adderis and Aspix:</strong> Storm Adepts, Sandswept Hunters, Krolusks, Shrouded Fangs (start stealthed).</li>
+<li><strong>Bridge:</strong> dodge the swirlies.</li>
+<li><strong>To Merektha:</strong> Poisonous Vipers, Lightning Serpents, Krolusk Matriarch, Brood Tenders.</li>
+<li><strong>Loose Spark gauntlet to Galvazzt:</strong> dodge the orbs and kill the Spark Channeler.</li>
+<li><strong>Eyes of Sethraliss:</strong> click both eyes (ticking damage, adds), then the skull opens to the Avatar.</li>
+</ol>
+<p><strong>Packs that have wiped us:</strong> the Orb Watcher pull around 27:00 (Oct 10: five Caustic Stomp deaths), the Krolusk Matriarch / Serpent pull around 9:30 (Oct 10 and Nov 13).</p></section><section id="temple-of-sethraliss/interrupts-and-dispels"><h2>Interrupts and dispels</h2><p>Our most-missed casts here: Temple Disruptor (52 misses), Storm Adept (23), Twisted Hexxer (14).</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Mob</th>
+<th>Cast</th>
+<th>Who kicks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Temple Disruptor</td>
+<td>Essence Disruption</td>
+<td>Everyone; CC it if kicks are down</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Faithless Subjugator</td>
+<td>Addle Mind</td>
+<td>Grimravage, backup Menag</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Twisted Hexxer</td>
+<td>Flame Shock</td>
+<td>Rotation, especially at the Avatar</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Shrouded Fang</td>
+<td>Poisoned Cheap Shot</td>
+<td>Menag</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Toxic Viper / Merektha</td>
+<td>Poison Spit</td>
+<td>Jonart, backup Grimravage</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Storm Adept, Imbued Stormcaller</td>
+<td>Lightning Bolt</td>
+<td>Rotation</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Brood Tender</td>
+<td>Venom Bolt</td>
+<td>Spare kicks</td>
+</tr>
+<tr>
+<td>—</td>
+<td>Sandswept Hunter</td>
+<td>Arrow Barrage</td>
+<td>Stun or CC (killed Jonart twice on Dec 4)</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Debuff</th>
+<th>From</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Imbued Conduction</td>
+<td>Imbued Stormcaller</td>
+<td>Gunir, before it expires (else stun)</td>
+</tr>
+<tr>
+<td>Cytotoxin, Poison Spit, Cheap Shot stun</td>
+<td>Vipers, Shrouded Fang</td>
+<td>Grimravage (Cleanse Toxins)</td>
+</tr>
+<tr>
+<td>Addle Mind</td>
+<td>Faithless Subjugator</td>
+<td>Curse: no dispel, so kick it</td>
+</tr>
+<tr>
+<td>Accumulate Charge</td>
+<td>Agitated Nimbus</td>
+<td>Purge: Jonart or Gunir</td>
+</tr>
+</tbody>
+</table></section><section id="temple-of-sethraliss/boss-1-adderis-and-aspix"><h2>Boss 1: Adderis and Aspix</h2><p>Swap targets the moment Storm Blessed moves, and collapse to the boss for Thunder and Lightning. That soak killed 3 of us.</p>
+<ol>
+<li>Storm Blessed (immunity) passes to the other boss at 40%: swap immediately.</li>
+<li>Gale Force: spread loosely; use walls to stop the knockback. Then group in melee for Thunder and Lightning.</li>
+<li>Tempest Winds: the two debuffed players drop puddles away from the group.</li>
+<li>After Adderis dies, Aspix frenzies and everything comes faster.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensive on Adderis's Overload.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Spot-heal Gust targets.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Swap on Storm Blessed; soak Thunder and Lightning together.</td>
+</tr>
+</tbody>
+</table></section><section id="temple-of-sethraliss/boss-2-merektha"><h2>Boss 2: Merektha</h2><p>Kill the snakes under the boss and stay out of the Burrow path. Burrowquake and Burrow caused 6 of our 11 deaths here.</p>
+<ol>
+<li>Lightning Bite: tank defensive every time.</li>
+<li>Knot of Snakes on 2 players: stack in melee, AoE-stun, cleave the snakes under the boss.</li>
+<li>Thunder Spit: drop circles at the edge.</li>
+<li>Full energy: 3 Toxic Vipers and a Storm Serpent spawn and she Burrows. Kill adds while dodging charges.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Pull Storm Serpents to the edge (they drop a Storm Catalyst).</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Cleanse Toxins on Poison Spit DoTs.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldown for Serpentstorm.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Kick Poison Spit, kill adds, avoid being knocked into puddles.</td>
+</tr>
+</tbody>
+</table></section><section id="temple-of-sethraliss/boss-3-galvazzt"><h2>Boss 3: Galvazzt</h2><p>Soak the spires or the group dies. Consume Charge at full energy is close to a wipe, and Induction Field plus Consume Charge account for 8 of our 12 deaths here.</p>
+<ol>
+<li>A non-tank steps between each Lightning Spire set and the boss to stop his energy gain.</li>
+<li>Spread defensives and healing cooldowns across the soaks.</li>
+<li>Menag kites him around the room to keep spires easy to reach and avoid Induction puddles.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Kite in a circle, away from Induction puddles.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Healing cooldowns staggered for soak rounds.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Assign spire soaks before the pull: Grimravage, Jonart, Felstraw in rotation.</td>
+</tr>
+</tbody>
+</table></section><section id="temple-of-sethraliss/boss-4-avatar-of-sethraliss"><h2>Boss 4: Avatar of Sethraliss</h2><p>Grab every Lifeforce soak before it bursts. Corruption Burst from unsoaked Lifeforce killed 8 of us, including two wipes on Oct 4.</p>
+<ol>
+<li>Kill the Corrupted Guardian first.</li>
+<li>Each Guardian death: 20-yard AoE, then three Corrupted Lifeforce soaks. Grab them within 6 seconds or they explode (Corruption Burst). Soaking gives Corruption, so DPS take them.</li>
+<li>Kick Flame Shock; drop Latent Hex puddles at the room's edge.</li>
+<li>After the Essence Defiler dies, Gunir heals the Avatar while kiting Faithless Tormentors. Everyone else CCs and AoEs Tormentors (each heals the Avatar).</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensive for Vile Charge.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Heal the Avatar, kite Tormentors.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Guardian first; three named Lifeforce soakers (Grimravage, Jonart, Felstraw).</td>
+</tr>
+</tbody>
+</table></section><section id="temple-of-sethraliss/cheat-sheet"><h2>Cheat sheet</h2><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensive on Overload and every Lightning Bite. Storm Serpents to the edge. Kite Galvazzt in a circle.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Dispel Imbued Conduction. Heal the Avatar and kite Tormentors.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Cleanse Toxins (Cytotoxin, Poison Spit). Kick Addle Mind. Spire soak #1, Lifeforce soak #1.</td>
+</tr>
+<tr>
+<td>Jonart</td>
+<td>Kick Poison Spit. Stun Arrow Barrage. Spire soak #2, Lifeforce soak #2.</td>
+</tr>
+<tr>
+<td>Felstraw</td>
+<td>Kick Temple Disruptors. Spire soak #3, Lifeforce soak #3.</td>
+</tr>
+</tbody>
+</table></section><p class="sources">Sources: <a href="https://www.method.gg/guides/dungeons/temple-of-sethraliss" target="_blank" rel="noopener">Method</a> · <a href="https://expcarry.com/temple-of-sethraliss-mythic-plus-guide" target="_blank" rel="noopener">ExpCarry</a> · <a href="https://www.icy-veins.com/wow/temple-of-sethraliss-dungeon-guide" target="_blank" rel="noopener">Icy Veins</a>. Deaths, kicks and split times are from our own combat logs.</p></article><article class="guide" id="g-kings-rest" hidden><h1>Kings&#x27; Rest <span class="sub">+11 strategy guide · timer 33:00</span></h1><p class="lead">Mchimba the Embalmer is our Kings&#x27; Rest wall: we wiped on him in 3 of our last 4 runs, and Wretched Discharge from the mummies is the kick we miss most. The Dec 12 +11 timed in 28:17 shows the route works when Mchimba goes clean.</p><nav class="toc"><a href="#kings-rest/overview">Overview</a> · <a href="#kings-rest/route-and-pulls">Route and pulls</a> · <a href="#kings-rest/interrupts-and-dispels">Interrupts and dispels</a> · <a href="#kings-rest/boss-1-the-golden-serpent">Boss 1: The Golden Serpent</a> · <a href="#kings-rest/boss-2-mchimba-the-embalmer">Boss 2: Mchimba the Embalmer</a> · <a href="#kings-rest/boss-3-the-council-of-tribes">Boss 3: The Council of Tribes</a> · <a href="#kings-rest/boss-4-king-dazar">Boss 4: King Dazar</a> · <a href="#kings-rest/cheat-sheet">Cheat sheet</a></nav><section id="kings-rest/overview"><h2>Overview</h2><ul>
+<li><strong>Timer:</strong> 33:00.</li>
+<li><strong>Our best:</strong> +11 timed in 28:17 (Dec 12).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Where we died (+9 and up, 6 runs)</th>
+<th>Deaths</th>
+<th>What killed us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trash</td>
+<td>29</td>
+<td>Shadow of Zul's Erupting Darkness (8), Animated Guardian Suppression Slam, Ghostly Brutes</td>
+</tr>
+<tr>
+<td>Mchimba the Embalmer</td>
+<td>16</td>
+<td>Embalm (Interment Construct), Wretched Discharge, Burn Corruption, Drain Fluids</td>
+</tr>
+<tr>
+<td>The Council of Tribes</td>
+<td>10</td>
+<td>Barrel Through (6)</td>
+</tr>
+<tr>
+<td>King Dazar</td>
+<td>1</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Split times to beat (+11, Dec 12)</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Golden Serpent dead</td>
+<td>6:04</td>
+</tr>
+<tr>
+<td>Mchimba dead</td>
+<td>15:51</td>
+</tr>
+<tr>
+<td>Council dead</td>
+<td>23:43</td>
+</tr>
+<tr>
+<td>Dazar dead</td>
+<td>27:50</td>
+</tr>
+</tbody>
+</table></section><section id="kings-rest/route-and-pulls"><h2>Route and pulls</h2><p>Import Method's route into Mythic Dungeon Tools: <a target="_blank" rel="noopener" href="https://wago.io/U22_Bys16">wago.io/U22_Bys16</a>. Season 2 fixed the Council order (Kula the Butcher, then Aka'ali, then Zanazal) and redesigned Shadow of Zul and Dazar, so ignore old Battle for Azeroth notes.</p>
+<ol>
+<li><strong>Golden Serpent:</strong> Minions of Zul (purge Bound By Shadow), Animated Guardians, Risen Hexers, Shadow-Borne Champions.</li>
+<li><strong>Gauntlet of troll kings and queens (random order) to Mchimba</strong>, then Mchimba's room (constructs, Embalming Fluid, Half-Finished Mummies).</li>
+<li><strong>Council of Tribes:</strong> Spectral Shamans, Phantom Hex Priests, Royal Berserkers, Ghostly Brutes.</li>
+<li><strong>Shadow of Zul</strong> blocks the path to Dazar.</li>
+</ol>
+<p><strong>Packs that have wiped us:</strong> Shadow of Zul (Oct 26, 8 deaths to Erupting Darkness), the Ghostly Brute pack around 17:40 (Dec 12, started when Menag died to a fall).</p></section><section id="kings-rest/interrupts-and-dispels"><h2>Interrupts and dispels</h2><p>Our most-missed casts here: Half-Finished Mummy (10 misses), Zanazal the Wise (8), Queen Wasi (6), Reban (5).</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Mob</th>
+<th>Cast</th>
+<th>Who kicks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Half-Finished Mummy</td>
+<td>Wretched Discharge</td>
+<td>Rotation: Menag → Jonart → Grimravage</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Zanazal the Wise (Council)</td>
+<td>Poison Nova</td>
+<td>Everyone</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Seneschal M'bara</td>
+<td>Unholy Mending</td>
+<td>Jonart; purge if it lands</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Queen Wasi</td>
+<td>Bind Soul</td>
+<td>Grimravage; spare kicks on Soul Bolt</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Risen Hexer</td>
+<td>Hex Volley</td>
+<td>Menag</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Phantom Hex Priest</td>
+<td>Hex</td>
+<td>Jonart; spare kicks on Spectral Bolt</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Reban (Dazar)</td>
+<td>Deathly Roar</td>
+<td>Menag, backup Grimravage</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Debuff</th>
+<th>From</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shadowfrost Bolt, Frost Shock</td>
+<td>Risen Hexer, Spectral Shaman</td>
+<td>Gunir, or Blessing of Freedom</td>
+</tr>
+<tr>
+<td>Serpent Strike, Embalming Fluid</td>
+<td>Queen Patlaa, Embalming Fluid</td>
+<td>Grimravage (Cleanse Toxins)</td>
+</tr>
+<tr>
+<td>Bound By Shadow, Captain's Bulwark, Unholy Mending</td>
+<td>Minions, Guard Captain, M'bara</td>
+<td>Purge: Jonart or Gunir</td>
+</tr>
+<tr>
+<td>Hex</td>
+<td>Phantom Hex Priest</td>
+<td>Curse: no dispel, so kick it</td>
+</tr>
+</tbody>
+</table></section><section id="kings-rest/boss-1-the-golden-serpent"><h2>Boss 1: The Golden Serpent</h2><p>Drop gold puddles together and cleave the blobs before they reach the boss. We don't die here; the goal is speed.</p>
+<ol>
+<li>Spit Gold hits 2 players: drop puddles near the old ones.</li>
+<li>Kill the gold blobs before Lucre's Call empowers the boss.</li>
+<li>Serpentine Gust: healer channel to heal through.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Tail Thrash is minor. Hold the boss near the puddle spot.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldown for Serpentine Gust.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Cleave blobs, defensive if Spit Gold is heavy.</td>
+</tr>
+</tbody>
+</table></section><section id="kings-rest/boss-2-mchimba-the-embalmer"><h2>Boss 2: Mchimba the Embalmer</h2><p>Kick every Wretched Discharge and free the Entomb target fast. Embalm and the mummies caused 9 of our 16 deaths here.</p>
+<ol>
+<li>Drain Fluids channels into a player: avoid the circles; the target uses a defensive or combat drop. If it finishes, heal them above 90%.</li>
+<li>Burn Corruption: drop fire puddles away from the boss and the sarcophagi.</li>
+<li>Awakening Slam: top everyone, then cleave the two mummies and kick Wretched Discharge.</li>
+<li>Entomb: spread out to find the right sarcophagus and shake it, or he summons more mummies.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Gather mummies; kicks on Discharge.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Top the group before Awakening Slam; heal Drain Fluids targets above 90%.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Mummies first, kick rotation, find the Entomb fast.</td>
+</tr>
+</tbody>
+</table></section><section id="kings-rest/boss-3-the-council-of-tribes"><h2>Boss 3: The Council of Tribes</h2><p>Group up for Barrel Through every time, even after Aka'ali dies. Barrel Through caused 6 of our 10 deaths here.</p>
+<ol>
+<li>Kula the Butcher: avoid the opening Whirling Axes; tank her in the center (her body keeps casting after death).</li>
+<li>Aka'ali: group for the Barrel Through soak. Tank kites or uses a big defensive on Debilitating Backhand.</li>
+<li>Zanazal: everyone kicks Poison Nova. Kill totems in order <strong>Explosive → Thundering → Torrent</strong>.</li>
+<li>Severing Axe hits a random player: defensive or extra healing.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Kula in the center; defensive on Backhand.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Arc Lightning always hits the tank.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Soak Barrel Through together, totem order, kick Poison Nova.</td>
+</tr>
+</tbody>
+</table></section><section id="kings-rest/boss-4-king-dazar"><h2>Boss 4: King Dazar</h2><p>Kill Reban first and spread for Aerial Smash. Dazar has only killed one of us at +9 and up.</p>
+<ol>
+<li>Reban comes on pull: kill him first, dodge his Hunting Leap, kick Deathly Roar.</li>
+<li>At 80% Dazar mounts T'zala (Eternal Bond).</li>
+<li>Aerial Smash hits 2 players: spread. Mounted, it becomes Quaking Leap on 4 players with extra AoE.</li>
+<li>Blade Combo: tank buster, right after T'zala's Savage Maul.</li>
+<li>Gilded Destruction: heal through; point the boss away (his melee becomes frontals).</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensive for Blade Combo. Point him away in Gilded Destruction.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldown for Quaking Leap and Gilded Destruction.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Reban first, spread, dodge Impaling Spear.</td>
+</tr>
+</tbody>
+</table></section><section id="kings-rest/cheat-sheet"><h2>Cheat sheet</h2><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Gather mummies. Kula in the center. Defensives for Backhand and Blade Combo. Kick Hex Volley and Deathly Roar.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Heal Drain Fluids targets above 90%. Top up before Awakening Slam. Cooldowns for Quaking Leap.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Kick Bind Soul and Discharge #3. Cleanse Serpent Strike and Embalming Fluid. Freedom on Shadowfrost Bolt.</td>
+</tr>
+<tr>
+<td>Jonart</td>
+<td>Kick Unholy Mending, Hex, Discharge #2. Spellsteal Bound By Shadow and Captain's Bulwark.</td>
+</tr>
+<tr>
+<td>Felstraw</td>
+<td>Kick Poison Nova. Totems Explosive → Thundering → Torrent. Soak Barrel Through with the group.</td>
+</tr>
+</tbody>
+</table></section><p class="sources">Sources: <a href="https://www.method.gg/guides/dungeons/kings-rest" target="_blank" rel="noopener">Method</a> · <a href="https://expcarry.com/wow-kings-rest-mythic-plus-guide-season-2" target="_blank" rel="noopener">ExpCarry</a> · <a href="https://www.icy-veins.com/wow/kings-rest-dungeon-guide" target="_blank" rel="noopener">Icy Veins</a>. Deaths, kicks and split times are from our own combat logs.</p></article><article class="guide" id="g-the-blinding-vale" hidden><h1>The Blinding Vale <span class="sub">+11 strategy guide · timer 30:00</span></h1><p class="lead">Go left: we timed 6 of 7 runs where we killed Lightblossom Trinity first, and all three runs where we started with Ikuzz went over time. The Dec 12 +11 (left-first) timed in 25:25 with only 2 deaths.</p><nav class="toc"><a href="#the-blinding-vale/overview">Overview</a> · <a href="#the-blinding-vale/route-and-pulls">Route and pulls</a> · <a href="#the-blinding-vale/interrupts-and-dispels">Interrupts and dispels</a> · <a href="#the-blinding-vale/boss-1-lightblossom-trinity">Boss 1: Lightblossom Trinity</a> · <a href="#the-blinding-vale/boss-2-ikuzz-the-light-hunter">Boss 2: Ikuzz the Light Hunter</a> · <a href="#the-blinding-vale/boss-3-lightwarden-ruia">Boss 3: Lightwarden Ruia</a> · <a href="#the-blinding-vale/boss-4-ziekket">Boss 4: Ziekket</a> · <a href="#the-blinding-vale/cheat-sheet">Cheat sheet</a></nav><section id="the-blinding-vale/overview"><h2>Overview</h2><ul>
+<li><strong>Timer:</strong> 30:00. <strong>Forces needed:</strong> 686 (older routes use 655).</li>
+<li><strong>Our best:</strong> +11 timed in 25:25 (Dec 12).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Where we died (+9 and up, 6 runs)</th>
+<th>Deaths</th>
+<th>What killed us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trash</td>
+<td>37</td>
+<td>Overgrown Hydra Lightmaw Beams (6), Virid Grovekeepers, Potatoad Matriarch Toxic Spew</td>
+</tr>
+<tr>
+<td>Lightwarden Ruia</td>
+<td>14</td>
+<td>Grievous Thrash (7), Pulverizing Strikes, Lightfire Beams</td>
+</tr>
+<tr>
+<td>Ikuzz the Light Hunter</td>
+<td>13</td>
+<td>Lightcrazed Frenzy (4), Bloodthorn Roots (4), Incise (3)</td>
+</tr>
+<tr>
+<td>Ziekket</td>
+<td>7</td>
+<td>Lightspawn Lashers, Lightbloom's Might</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Split times to beat (+11, Dec 12)</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lightblossom Trinity dead</td>
+<td>8:04</td>
+</tr>
+<tr>
+<td>Ikuzz dead</td>
+<td>12:49</td>
+</tr>
+<tr>
+<td>Ruia dead</td>
+<td>19:10</td>
+</tr>
+<tr>
+<td>Ziekket dead</td>
+<td>25:23</td>
+</tr>
+</tbody>
+</table></section><section id="the-blinding-vale/route-and-pulls"><h2>Route and pulls</h2><p>Import Method's route into Mythic Dungeon Tools: <a target="_blank" rel="noopener" href="https://wago.io/HLI3Wq7sA">wago.io/HLI3Wq7sA</a> and check it reaches 686 forces.</p>
+<ol>
+<li><strong>Left to Lightblossom Trinity.</strong> Gunir (Priest) or Grimravage (Paladin) uses the Light-Starved Blossom for Flourishing Stride: +20% speed and +5% haste for 2 minutes. Plan which pulls get it before clicking.</li>
+<li><strong>Cross to Ikuzz.</strong></li>
+<li><strong>Fly down to Lightwarden Ruia.</strong> Many mobs here carry Lightwarden's Blight (AoE and puddle on death).</li>
+<li><strong>Potatoad Matriarch section</strong> (60 forces, 8.75%): budget a cooldown cycle, kill Toadspawn eggs before they hatch.</li>
+<li><strong>Ziekket.</strong></li>
+</ol>
+<p><strong>Packs that have wiped us:</strong> the Virid Grovekeeper / Underbrush Stalker pulls (Oct 2 at 25:39, 8 deaths; Nov 2 at 18:04), the Potatoad Matriarch (Oct 2), and Overgrown Hydra pulls (Lightmaw Beams).</p></section><section id="the-blinding-vale/interrupts-and-dispels"><h2>Interrupts and dispels</h2><p>Our most-missed casts here: Radiant Spellsower (20 misses), Leafy Grovecrawler (15), Kezkitt (11).</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Mob</th>
+<th>Cast</th>
+<th>Who kicks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Radiant Spellsower</td>
+<td>Light Bolt Volley</td>
+<td>Menag, backup Jonart; CC it at low health (Call The Grove)</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Lightfeather Petalwing</td>
+<td>Disorienting Screech</td>
+<td>Grimravage</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Lightwarden Ruia (Moonkin)</td>
+<td>Warden's Wrath</td>
+<td>Rotation</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Kezkitt (Trinity)</td>
+<td>Light Bolt</td>
+<td>Named kicker: Jonart</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Ziekket's adds</td>
+<td>Lightspore Shot</td>
+<td>Everyone while adds are up</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Leafy Grovecrawler</td>
+<td>Seed Shot</td>
+<td>Spare kicks</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Debuff</th>
+<th>From</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Toxic Spew</td>
+<td>Potatoad Matriarch</td>
+<td>Grimravage (Cleanse Toxins), assigned before the pull</td>
+</tr>
+<tr>
+<td>Spore Spines</td>
+<td>Lasher (on tank)</td>
+<td>Gunir, or freedom</td>
+</tr>
+<tr>
+<td>Bloodthorn Roots</td>
+<td>Ikuzz</td>
+<td>Blessing of Freedom or cleave them</td>
+</tr>
+</tbody>
+</table></section><section id="the-blinding-vale/boss-1-lightblossom-trinity"><h2>Boss 1: Lightblossom Trinity</h2><p>Soak the circles during Lightblossom Beam and keep Kezkitt's Light Bolt kicked.</p>
+<ol>
+<li>Position the bosses near a Fertile Loam circle.</li>
+<li>Avoid the Lightsower Dash line through the circles.</li>
+<li>Lightblossom Beam: Menag and two others soak circles (else Lightbloom Overgrowth).</li>
+<li>After the beam, move the bosses off Light-Scorched Earth before the next Bedrock Slam.</li>
+<li>Thornblade target: move away from allies when Lekshi jumps to you.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensive for Bedrock Slam. Soak a circle.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Heal Thornblade targets.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Two circle soakers (Grimravage, Felstraw); Jonart kicks Light Bolt.</td>
+</tr>
+</tbody>
+</table></section><section id="the-blinding-vale/boss-2-ikuzz-the-light-hunter"><h2>Boss 2: Ikuzz the Light Hunter</h2><p>Don't get pushed into roots, and save cooldowns for 50% when Lightcrazed Frenzy starts. Frenzy and roots caused 8 of our 13 deaths here, including a wipe on Nov 2.</p>
+<ol>
+<li>Avoid Bloodthorn Roots; cleave them or Blessing of Freedom (clears several).</li>
+<li>Verdant Stomp: don't get pushed into a root; group near the boss so the delayed roots can be cleaved.</li>
+<li>Bloodthirsty Gaze: the fixated player runs, kiting him over roots to break them.</li>
+<li>At 50%, Lightcrazed Frenzy: defensives and healer cooldowns.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Keep him near the group for root cleave.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Heal through Thorncaller Roar pulses; cooldown at 50%.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Cleave roots, kite Gaze over roots.</td>
+</tr>
+</tbody>
+</table></section><section id="the-blinding-vale/boss-3-lightwarden-ruia"><h2>Boss 3: Lightwarden Ruia</h2><p>Bear Form is where we die: Grievous Thrash caused 7 of our 14 deaths here. Menag needs a bleed plan and DPS must spread for Pulverizing Strikes.</p>
+<ol>
+<li><strong>Moonkin (100–70%):</strong> kick Warden's Wrath. Avoid Lightfall. Three players get Lightfire: defensives, stack together, dodge the tornadoes when it ends.</li>
+<li><strong>Bear (70–40%):</strong> Mangling Claws on the tank; Grievous Thrash bleeds. Pulverizing Strikes targets: spread out.</li>
+<li><strong>Haranir (40%–end):</strong> Spirits of the Vale rotates all four mechanics every 8 seconds. Save DPS cooldowns for 40%.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensives through Bear Form.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldowns at 70% and 40%.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Kick Warden's Wrath, spread for Pulverizing Strikes, burn at 40%.</td>
+</tr>
+</tbody>
+</table></section><section id="the-blinding-vale/boss-4-ziekket"><h2>Boss 4: Ziekket</h2><p>Kill the Awaken the Lightbloom adds, then burn their bodies with Concentrated Lightbeam near the platform edge.</p>
+<ol>
+<li>Oozing Xylem: constant group damage all fight.</li>
+<li>Awaken the Lightbloom: kill the adds; kick and CC to cut Lightspore Shot.</li>
+<li>Hit their bodies with Concentrated Lightbeam to destroy them (leaves a big puddle, so do it at the edge).</li>
+<li>Soak Lightbloom's Essence orbs before they reach the boss; spread the soaks.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Boss and adds near the platform edge. Defensive for Thornspike.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Steady healing for Oozing Xylem; extra on orb soakers.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Adds, kicks, orb soaks in rotation.</td>
+</tr>
+</tbody>
+</table></section><section id="the-blinding-vale/cheat-sheet"><h2>Cheat sheet</h2><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Left first. Defensive for Bedrock Slam and through Ruia's Bear Form. Kick Light Bolt Volley.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Flourishing Stride buff (or Grimravage). Cooldowns at Ikuzz 50% and Ruia 70% / 40%.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Cleanse Toxic Spew. Kick Disorienting Screech. Freedom on roots. Trinity circle soaker.</td>
+</tr>
+<tr>
+<td>Jonart</td>
+<td>Kick Kezkitt's Light Bolt and Warden's Wrath. Spread for Pulverizing Strikes.</td>
+</tr>
+<tr>
+<td>Felstraw</td>
+<td>Trinity circle soaker. Ziekket orb soaks. Spare kicks on Seed Shot.</td>
+</tr>
+</tbody>
+</table></section><p class="sources">Sources: <a href="https://www.method.gg/guides/dungeons/the-blinding-vale" target="_blank" rel="noopener">Method</a> · <a href="https://expcarry.com/wow-midnight-blinding-vale-mythic-plus-route-guide" target="_blank" rel="noopener">ExpCarry</a>. Deaths, kicks and split times are from our own combat logs.</p></article><article class="guide" id="g-voidscar-arena" hidden><h1>Voidscar Arena <span class="sub">+11 strategy guide · timer 30:00</span></h1><p class="lead">Voidscar is our deadliest dungeon: 95 deaths in 6 runs at +9 and up, two-thirds of them on trash. Only 1 of our five +11s was timed; the 25:06 on Nov 30 shows how fast it goes when Brutal Overseers and Charonus are clean.</p><nav class="toc"><a href="#voidscar-arena/overview">Overview</a> · <a href="#voidscar-arena/route-and-pulls">Route and pulls</a> · <a href="#voidscar-arena/interrupts-and-dispels">Interrupts and dispels</a> · <a href="#voidscar-arena/boss-1-taz-rah">Boss 1: Taz&#x27;Rah</a> · <a href="#voidscar-arena/boss-2-atroxus">Boss 2: Atroxus</a> · <a href="#voidscar-arena/boss-3-charonus">Boss 3: Charonus</a> · <a href="#voidscar-arena/cheat-sheet">Cheat sheet</a></nav><section id="voidscar-arena/overview"><h2>Overview</h2><ul>
+<li><strong>Timer:</strong> 30:00.</li>
+<li><strong>Our best:</strong> +11 timed in 25:06 (Nov 30).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Where we died (+9 and up, 6 runs)</th>
+<th>Deaths</th>
+<th>What killed us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trash</td>
+<td>63</td>
+<td>Brutal Overseer Brutal Slams (8), Agitated Voidscythe Corrosive Essence (6), Aegyra, Brutok's Fel Steps</td>
+</tr>
+<tr>
+<td>Charonus</td>
+<td>22</td>
+<td>Void Cascade (6), Unstable Singularity (5), Condensed Mass (4), Cosmic Crash (3)</td>
+</tr>
+<tr>
+<td>Taz'Rah</td>
+<td>5</td>
+<td>Dark Bloom</td>
+</tr>
+<tr>
+<td>Atroxus</td>
+<td>5</td>
+<td>Noxious Breath</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Split times to beat (+11, Nov 30)</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Taz'Rah dead</td>
+<td>9:38</td>
+</tr>
+<tr>
+<td>Atroxus dead</td>
+<td>16:40</td>
+</tr>
+<tr>
+<td>Charonus dead</td>
+<td>25:00</td>
+</tr>
+</tbody>
+</table></section><section id="voidscar-arena/route-and-pulls"><h2>Route and pulls</h2><p>Import Method's route into Mythic Dungeon Tools: <a target="_blank" rel="noopener" href="https://wago.io/1s56kmJ_N">wago.io/1s56kmJ_N</a>. MDT fixed Voidscar's pack data on Aug 25, so don't use an older route, and check the bar reaches 100%.</p>
+<ol>
+<li><strong>Left path to Aegyra the Unyielding</strong> for Proof of Endurance (30 min). Fewer interrupts than the right path.</li>
+<li><strong>Taz'Rah.</strong></li>
+<li><strong>Arena trash to Atroxus:</strong> take the Watchful Harrower side. It needs fewer poison dispels, and Grimravage is our only one.</li>
+<li><strong>Atroxus.</strong></li>
+<li><strong>Final arena:</strong> kill all three Devouring Brutalizers to open Charonus.</li>
+</ol>
+<p><strong>Packs that have wiped us:</strong>
+- <strong>Aegyra:</strong> 9 deaths in the first 6 minutes on Nov 13 (Savage Smash, Aftershock, Earthsplitter). Spread for Savage Smash and kill Champion's Spear fast.
+- <strong>Brutok:</strong> Nov 21 at 5:33. Move as little as possible (Fel Steps).
+- <strong>Brutal Overseers:</strong> 12 deaths between 12:00 and 13:30 on Nov 30. Break the shield during Brutal Slams.
+- <strong>Agitated Voidscythes:</strong> Nov 30 around 21:30.</p></section><section id="voidscar-arena/interrupts-and-dispels"><h2>Interrupts and dispels</h2><p>Our most-missed casts here: Voidminder (17 misses), Enthralled Shaman (15), Dominated Brawler (11).</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Mob</th>
+<th>Cast</th>
+<th>Who kicks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Voidminder</td>
+<td>Mending Void</td>
+<td>Menag, backup Jonart</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Dominated Brawler</td>
+<td>Demoralizing Shout</td>
+<td>Grimravage, backup Menag</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Kilivore Screamer</td>
+<td>Mad Shriek (AoE fear)</td>
+<td>Jonart</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Angry Krolusk</td>
+<td>Violent Sand</td>
+<td>Rotation</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Enthralled Shaman</td>
+<td>Lava Bolt</td>
+<td>Spare kicks; kill Magma Totems</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Debuff</th>
+<th>From</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Corrosive Essence (3 players)</td>
+<td>Agitated Voidscythe</td>
+<td>Grimravage (Cleanse Toxins), plus defensives</td>
+</tr>
+<tr>
+<td>Melt Armor</td>
+<td>Sycophantic Tarasek</td>
+<td>Gunir, on the tank</td>
+</tr>
+<tr>
+<td>Bolster, Feral Rage</td>
+<td>Tuskarr, Raging Raptor</td>
+<td>No soothe: kite or burn</td>
+</tr>
+<tr>
+<td>Condensed Mass</td>
+<td>Gravitic Orbs (Charonus)</td>
+<td>Defensive or Blessing of Freedom</td>
+</tr>
+</tbody>
+</table></section><section id="voidscar-arena/boss-1-taz-rah"><h2>Boss 1: Taz&#x27;Rah</h2><p>Keep the Umbral Rupture puddles clumped at the edge and keep rotating. Dark Bloom caused 4 of our 5 deaths here.</p>
+<ol>
+<li>Nether Dash: spread loosely near the room's edge; keep shades together so puddles clump.</li>
+<li>Dark Bloom: puddles launch orbs. Keep rotating to dodge.</li>
+<li>Void Blast: tank defensive; don't get knocked into puddles.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensive on Void Blast; keep your back away from puddles.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Heal orb hits.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Edge positioning, keep moving with the orbs.</td>
+</tr>
+</tbody>
+</table></section><section id="voidscar-arena/boss-2-atroxus"><h2>Boss 2: Atroxus</h2><p>Stay close to the boss so Noxious Breath is easy to sidestep, and kill each Toxic Creeper.</p>
+<ol>
+<li>Noxious Breath: frontal on a random player. Stand close.</li>
+<li>Monstrous Roar: a Toxic Creeper spawns and pulses AoE. Swap and kill it.</li>
+<li>Poison Splash: avoid the puddles (Mind-Numbing Poison).</li>
+<li>Sickening Bite stacks on the tank: Menag kites; Hulking Claw is a tank buster.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Kite for Sickening Bite stacks; keep the boss near an edge.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Avoid Poison Splash puddles.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Kill every Toxic Creeper.</td>
+</tr>
+</tbody>
+</table></section><section id="voidscar-arena/boss-3-charonus"><h2>Boss 3: Charonus</h2><p>Kite Gravitic Orbs into Unstable Singularities and run Void Cascade away from the group. Charonus killed 22 of us, with two wipes on Nov 21.</p>
+<ol>
+<li>Unstable Singularity: avoid the orbs (Atomized and pulsing AoE).</li>
+<li>Gravitic Orbs fixate DPS and stack Condensed Mass. Kite them through a Singularity to destroy both.</li>
+<li>Cosmic Crash: AoE around every player. Spread loosely.</li>
+<li>Void Cascade: the target runs away from the boss; everyone else clears the path.</li>
+<li>Dark Waves: tank frontal. Point it away.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensive on Dark Waves, point it away.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldowns when Cosmic Crash lines up with Singularity pulses.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Kite orbs into Singularities; spread for Crash.</td>
+</tr>
+</tbody>
+</table></section><section id="voidscar-arena/cheat-sheet"><h2>Cheat sheet</h2><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Left path to Aegyra. Kick Mending Void. Kite Sickening Bite. Point Dark Waves away.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Dispel Melt Armor off Menag. Cooldowns for Brutal Overseer pulls and Cosmic Crash.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Cleanse Corrosive Essence. Kick Demoralizing Shout. Freedom on Condensed Mass.</td>
+</tr>
+<tr>
+<td>Jonart</td>
+<td>Kick Mad Shriek. Kite Gravitic Orbs into Singularities. Spread for Savage Smash.</td>
+</tr>
+<tr>
+<td>Felstraw</td>
+<td>Don't move on Brutok (Fel Steps). Kill Magma Totems and Toxic Creepers.</td>
+</tr>
+</tbody>
+</table></section><p class="sources">Sources: <a href="https://www.method.gg/guides/dungeons/voidscar-arena" target="_blank" rel="noopener">Method</a> · <a href="https://expcarry.com/wow-midnight-voidscar-arena-mythic-plus-route-guide" target="_blank" rel="noopener">ExpCarry</a>. Deaths, kicks and split times are from our own combat logs.</p></article><article class="guide" id="g-altar-of-fangs" hidden><h1>Altar of Fangs <span class="sub">+11 strategy guide · timer 30:00</span></h1><p class="lead">Our +11 timed in 28:15 on Oct 26, but it&#x27;s a tight 30-minute timer. Rav&#x27;i has wiped us twice in one run (Carrion Burst), and the poison casters (High Evolutionist, Ula&#x27;tek&#x27;s Chosen, Primal Serpent) are our most-missed kicks.</p><nav class="toc"><a href="#altar-of-fangs/overview">Overview</a> · <a href="#altar-of-fangs/route-and-pulls">Route and pulls</a> · <a href="#altar-of-fangs/interrupts-and-dispels">Interrupts and dispels</a> · <a href="#altar-of-fangs/boss-1-rav-i">Boss 1: Rav&#x27;i</a> · <a href="#altar-of-fangs/boss-2-the-writhing-coil">Boss 2: The Writhing Coil</a> · <a href="#altar-of-fangs/boss-3-zul-jan">Boss 3: Zul&#x27;jan</a> · <a href="#altar-of-fangs/cheat-sheet">Cheat sheet</a></nav><section id="altar-of-fangs/overview"><h2>Overview</h2><ul>
+<li><strong>Timer:</strong> 30:00.</li>
+<li><strong>Our best:</strong> +11 timed in 28:15 (Oct 26).</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Where we died (+9 and up, 3 runs)</th>
+<th>Deaths</th>
+<th>What killed us</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trash</td>
+<td>17</td>
+<td>Paralyzing Shots (Twinfang Harrower), Bloodletter melee, Unstable Totem</td>
+</tr>
+<tr>
+<td>Rav'i</td>
+<td>10</td>
+<td>Carrion Burst (two wipes on Oct 12)</td>
+</tr>
+<tr>
+<td>Zul'jan</td>
+<td>5</td>
+<td>Axegrinder, Fang Empowered, Bloodletting</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Split times to beat (+11, Oct 26)</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rav'i dead</td>
+<td>9:48</td>
+</tr>
+<tr>
+<td>The Writhing Coil dead</td>
+<td>17:15</td>
+</tr>
+<tr>
+<td>Zul'jan dead</td>
+<td>27:59</td>
+</tr>
+</tbody>
+</table></section><section id="altar-of-fangs/route-and-pulls"><h2>Route and pulls</h2><p>Import Method's route into Mythic Dungeon Tools: <a target="_blank" rel="noopener" href="https://wago.io/qak6G3Uvs">wago.io/qak6G3Uvs</a>. There's no stable raw forces total for the current build, so make sure the bar reaches 100%.</p>
+<ol>
+<li><strong>Opening temple:</strong> destroy all 6 Caustic Mist Totems to open the path to Rav'i (missing one means backtracking).</li>
+<li><strong>Rav'i</strong>, then the return path.</li>
+<li><strong>Serpent wing to The Writhing Coil</strong>, then destroy 4 Infusion Totems to free the Ascendant Serpent mini-boss.</li>
+<li><strong>Zul'jan.</strong> Assign beam lanes before pulling. Anyone with 25 Midnight Cooking or Alchemy can use the Unfinished Mixture in the Zul'jan room for Mutating Elixir.</li>
+</ol>
+<p><strong>Packs that have wiped us:</strong> the Twinfang Harrower pull around 23:30 (Oct 4: Paralyzing Shots) and the Bloodletter / Rattling Writhe pull around 11:15 (Oct 26).</p></section><section id="altar-of-fangs/interrupts-and-dispels"><h2>Interrupts and dispels</h2><p>Our most-missed casts here: High Evolutionist (12 misses), Ula'tek's Chosen (8), Primal Serpent (8).</p>
+<table>
+<thead>
+<tr>
+<th>Priority</th>
+<th>Mob</th>
+<th>Cast</th>
+<th>Who kicks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Ula'tek's Chosen</td>
+<td>Mass Envenom</td>
+<td>Named kicker each cast: Menag → Jonart → Grimravage</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Primal Serpent</td>
+<td>Piercing Hiss</td>
+<td>Grimravage, backup Menag</td>
+</tr>
+<tr>
+<td>1</td>
+<td>The Writhing Coil / Uncoiled Writhes</td>
+<td>Toxic Atrophy (3 in a row)</td>
+<td>Menag, Jonart, Grimravage, in that order</td>
+</tr>
+<tr>
+<td>2</td>
+<td>High Evolutionist</td>
+<td>Envenom</td>
+<td>Jonart; CC the Evolve channel</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Debuff</th>
+<th>From</th>
+<th>Who</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Envenom, Mass Envenom DoTs</td>
+<td>Evolutionist, Chosen</td>
+<td>Grimravage (Cleanse Toxins), the busiest dispel</td>
+</tr>
+<tr>
+<td>Paralyzing Shots</td>
+<td>Twinfang Harrower</td>
+<td>Gunir, or Blessing of Freedom</td>
+</tr>
+<tr>
+<td>Regurgitate</td>
+<td>Rav'i</td>
+<td>Disease: Gunir or Grimravage</td>
+</tr>
+<tr>
+<td>Ravenous</td>
+<td>Ravenous Descendant</td>
+<td>No soothe: CC to reset</td>
+</tr>
+</tbody>
+</table></section><section id="altar-of-fangs/boss-1-rav-i"><h2>Boss 1: Rav&#x27;i</h2><p>Pick the right Bone Pile and break the Ssscavenging shield fast. Carrion Burst killed 8 of us across two wipes on Oct 12.</p>
+<ol>
+<li>Top the group before Ravenous Stomp.</li>
+<li>Triple Shot: spread loosely.</li>
+<li>Regurgitate waves: dodge; disease-dispel anyone hit.</li>
+<li>Before Ssscavenging, Menag moves her to a Bone Pile <strong>without</strong> a Twinfang corpse (avoids Feeding Frenzy).</li>
+<li>Ssscavenging: soak the Messy Eater spawns and pool damage to break the shield.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Pile choice. Watch Hydrastrike.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Heal through Ssscavenging.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Pool cooldowns for the shield; soak Messy Eaters.</td>
+</tr>
+</tbody>
+</table></section><section id="altar-of-fangs/boss-2-the-writhing-coil"><h2>Boss 2: The Writhing Coil</h2><p>Interrupt all three Toxic Atrophy casts and snap the tethers fast. We rarely die here; missed Atrophy kicks slow everything down.</p>
+<ol>
+<li>Toxic Atrophy comes 3 times in a row: three named kickers.</li>
+<li>Vindictive Onslaught: step out of the Burrowing Charge line; point Venom Jet away.</li>
+<li>Death Rattle: everyone tethered moves more than 10 yards out to snap it.</li>
+<li>Five Uncoiled Writhes spawn: stack, CC, cooldowns. Three cast Toxic Atrophy. After 25 seconds they recoil into Undermining lines: dodge.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Tail Scythe is minor. First Atrophy kick.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Steady healing for Synchronized Venom.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Break tethers, burn Writhes, kick Atrophy.</td>
+</tr>
+</tbody>
+</table></section><section id="altar-of-fangs/boss-3-zul-jan"><h2>Boss 3: Zul&#x27;jan</h2><p>Soak all four beams, then clear Ritual Venom with Bloodletting before it expires. Avoid the spinning axes.</p>
+<ol>
+<li>Ritual of the Fang: pre-assign four beam lanes (Menag, Grimravage, Jonart, Felstraw).</li>
+<li>Ritual Venom: clear stacks by taking physical damage (Bloodletting), which leaves a 30-second puddle.</li>
+<li>Boneslicer: stand in one of the two casts to clear up to 8 stacks.</li>
+<li>Axegrinder: dodge the 3 spinning axes.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Defensive on Chop Down; it drops puddles if you still have venom.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Cooldowns for beam soaks.</td>
+</tr>
+<tr>
+<td>DPS</td>
+<td>Own your beam lane; plan your Boneslicer clear.</td>
+</tr>
+</tbody>
+</table></section><section id="altar-of-fangs/cheat-sheet"><h2>Cheat sheet</h2><table>
+<thead>
+<tr>
+<th>Player</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Menag</td>
+<td>Pick the Bone Pile without a Twinfang corpse. Toxic Atrophy kick #1. Defensive on Chop Down. Beam lane 1.</td>
+</tr>
+<tr>
+<td>Gunir</td>
+<td>Dispel Paralyzing Shots and Regurgitate. Cooldowns for Ssscavenging and beam soaks.</td>
+</tr>
+<tr>
+<td>Grimravage</td>
+<td>Busiest poison cleanser (Envenom). Kick Piercing Hiss. Atrophy kick #3. Beam lane 2.</td>
+</tr>
+<tr>
+<td>Jonart</td>
+<td>Kick Envenom; CC Evolve. Atrophy kick #2. Beam lane 3. Time Warp on Rav'i.</td>
+</tr>
+<tr>
+<td>Felstraw</td>
+<td>Mass Envenom backup kicker. Beam lane 4. Implosion on Hatchlings and Writhes.</td>
+</tr>
+</tbody>
+</table></section><p class="sources">Sources: <a href="https://www.method.gg/guides/dungeons/altar-of-fangs" target="_blank" rel="noopener">Method</a> · <a href="https://wowcarry.com/blog/wow/dungeons/altar-of-fangs-mythic-plus-guide" target="_blank" rel="noopener">WowCarry</a> · <a href="https://www.icy-veins.com/wow/altar-of-fangs-dungeon-guide" target="_blank" rel="noopener">Icy Veins</a>. Deaths, kicks and split times are from our own combat logs.</p></article>
+</div>
+<script>
+const guides = [...document.querySelectorAll("article.guide")];
+function show() {
+  const [slug, sec] = decodeURIComponent(location.hash.slice(1)).split("/");
+  const id = guides.some(g => g.id === "g-" + slug) ? slug : "murder-row";
+  guides.forEach(g => g.hidden = g.id !== "g-" + id);
+  document.querySelectorAll(".pill").forEach(p => p.classList.toggle("on", p.dataset.slug === id));
+  const target = sec ? document.getElementById(id + "/" + sec) : null;
+  if (target) target.scrollIntoView(); else if (!sec) window.scrollTo(0, 0);
+  document.title = document.querySelector("#g-" + id + " h1").firstChild.textContent.trim() + " guide · Most Dishonorable";
+}
+window.addEventListener("hashchange", show); show();
+
+
+// Link ability, mob and boss names to Wowhead, using the ids the Death Recap
+// collected from our combat logs (deaths.html), falling back to the built-in list.
+const FALLBACK_IDS = {"s":{"Fel Domination":333889,"Summon Felguard":30146,"Arcane Intellect":1459,"Death's Advance":48265,"Prayer of Mending":33076,"Death's Caress":195292,"Blood Boil":50842,"Death and Decay":43265,"Vampiric Blood":55233,"Divine Protection":403876,"Lichborne":49039,"Mind Freeze":47528,"Heart Strike":206930,"Excavating Blast":1305201,"Earthbound's Imprint":1307205,"Marrowrend":195182,"Fel Armor":387846,"Unending Resolve":104773,"Refraction":1309786,"Rune of Void-Tainted Shell":1287955,"Call Dreadstalkers":104316,"Blessing of Dawn":210380,"Dancing Rune Weapon":49028,"Raise Dead":46585,"Tectonic Strike":1305225,"Vampiric Strike":433895,"Infliction of Sorrow":434144,"Hand of Gul'dan":105174,"Judgment":20271,"Crusading Strikes":408385,"Prismatic Barrier":235450,"Ice Cold":414658,"Flash Heal":2061,"Summon Demonic Tyrant":265187,"Divine Toll":375576,"Divine Hammer":198137,"Blight of Tongues":1271802,"Crushing Smash":1305213,"Wake of Ashes":255937,"Avenging Wrath":454351,"Death Strike":49998,"Lay on Hands":633,"Arcane Blast":30451,"Noxious Venom Gland":267402,"Counterspell":2139,"Shadowfury":30283,"Prayer of Healing":596,"Shadow Bolt":686,"Touch of the Magi":321507,"Divine Storm":53385,"Arcane Missiles":5143,"Grimoire: Imp Lord":1276452,"Hammer of Wrath":24275,"Smite":585,"Blade of Justice":184575,"Holy Fire":14914,"Holy Word: Chastise":88625,"Hammer of Light":427453,"Sacrosanct Crusade":461867,"Empyrean Hammer":431398,"The King's Unyielding Wind":1295275,"Rebuke":96231,"Arcane Barrage":44425,"Benediction":1262763,"Blinding Sleet":207167,"Prismatic Bolt":1295924,"Frostbolt":371984,"Implosion":196277,"Blast Chunks":1310489,"Demonbolt":264178,"Word of Glory":85673,"Holy Word: Serenity":2050,"Infernal Bolt":434506,"Fade":586,"Power Word: Fortitude":21562,"Supernova":157980,"Light's Potential":1236616,"Blinding Light":115750,"Dark Pact":108416,"Hammer of Justice":853,"Divine Shield":642,"Final Verdict":383328,"Psychic Scream":8122,"Death Grip":49576,"Shimmer":212653,"Purify":527,"Axe Toss":119914,"Icebound Fortitude":48792,"Ruination":434635,"Power Infusion":10060,"Death Coil":47541,"Steel Barrage":372794,"Blazing Rush":372088,"Divine Steed":190784,"Molten Steel":385292,"Burning Rush":111400,"Soulburn":385899,"Demonic Healthstone":452930,"Potion of Recklessness":1236994,"Hailburst":396044,"Hailbombs":384024,"Frigid Shard":372808,"Time Warp":80353,"Empowering Venom":1293316,"Arcane Surge":365350,"Chillstorm":397077,"Angelic Feather":121536,"Frost Overload":373688,"Anti-Magic Shell":48707,"Flaming Barrage":1305865,"Living Bomb":373693,"Gorefiend's Grasp":108199,"Inferno":373692,"Cinderbolt":384194,"Fiery Demise":1307372,"Mortal Coil":6789,"Blaze of Glory":373977,"Fiery Blast":1305955,"Fire Maw":395292,"Molten Blood":392570,"Dark Command":56222,"Rolling Thunder":392641,"Electrical Discharge":1310599,"Thunder Jaw":395303,"Storm Breath":391727,"Drain Life":234153,"Ritual of Blazebinding":1309540,"Searing Blows":372859,"Searing Wounds":372860,"Scorched Earth":372820,"Molten Boulder":372811,"Soulstone":20707,"Blaze Volley":373017,"Silvermoon Health Potion":1234768,"Divine Hymn":64844,"Burnout":373087,"Flash of Light":19750,"Thunderous Stomp":392406,"Lightning Torrent":1307488,"Stormcloud Detonation":392399,"Cleanse Toxins":213644,"Anti-Magic Zone":51052,"Tempest Stormshield":1310363,"Arcane Orb":153626,"Roaring Firebreath":1312684,"Stormslam":381513,"Winds of Change":381518,"Inferno Spit":381862,"Interrupting Cloudburst":381516,"Flaming Embers":1312669,"Gather Berries":1239001,"Razor Dive":1238439,"Earth Bolt":1241214,"Rotten Supplies":1297699,"Rotten Ground":1297701,"Feast of Misery":1238725,"Remove Curse":475,"Asphyxiate":221562,"Placing Offering":1239490,"Ravenous Bellow":1234681,"Spoiled Supplies":1234734,"Toxic Spores":1234846,"Bonespiked":1235405,"Hearty Bellow":1235125,"Frost Nova":122,"Darkflight":68992,"Frostbite":1265400,"Sheltered":1233904,"Harsh Winds":1252825,"Rumbling Ward":1296519,"Cryo Surge":1239871,"Snowdrift":1266193,"Fear":5782,"Glacial Tomb":1241464,"Pulverize":1240280,"Blessing of Freedom":1044,"Harsh Winter":1309964,"Primal Awakening":1250701,"Glacial Torment":1235549,"Raging Squall":1235641,"Rimeshatter":1263590,"Frozen Tempest":1235658,"Blizzard's Wrath":1236289,"Create Soulwell":29893,"Lightning Bolt":1246687,"Searing Magma":1246825,"Arc Lightning":1297778,"Primal Echo":1246957,"Shoot":1246847,"Singe Magic":132411,"Poison Spear Volley":1247030,"Earthquake":1247366,"Volatile Flames":1309931,"Will to Survive":59752,"Echoing Maul":1242887,"Defensive Stance":1261781,"Spectral Slash":1255577,"Overwhelming Onslaught":1297793,"Demoralizing Scream":1262253,"Echoing Fury":1243408,"Serrated Charge":1291399,"Slither Strike":1295635,"Arrow Barrage":1308116,"Sunder Slam":1291468,"Ground Pound":265966,"Gust":1288457,"Gale Force":1310712,"Thunder and Lightning":1288092,"Tempest Winds":1311808,"Overload":1308740,"Cytotoxin":1308148,"Serpent's Stormcall":1310402,"Sandburst Arrow":1292585,"Head Butt":272654,"Scouring Sand":272655,"Venom Bolt":1310683,"Lingering Storm":1293133,"Lightning Bite":1308838,"A Knot of Snakes":263958,"Haymaker":287712,"Thunder Spit":1298329,"Serpentstorm":1293048,"Burrowquake":1300227,"Poison Spit":267027,"Healthstone":6262,"Burrow":264206,"Release Charge":1293475,"Static Shocks":1310693,"Spark Step":264763,"Imbued Conduction":1296052,"Call Lightning":1293652,"Galvanized":266923,"Induction":1290531,"Induction Field":1291815,"Lightning Spire":1291598,"Consume Charge":266512,"Intercession":391054,"Loose Sparks":267483,"Siphon Energy":1303596,"Venomous Slash":1308546,"Caustic Stomp":1303486,"Venom Shrapnel":1303452,"Latent Hex":1311981,"Hex Muck":1300684,"Tainted Strike":1300803,"Vile Charge":1302618,"Agony of Sethraliss":1301253,"Corruption":1312214},"n":{"Earthbound Guardian":188011,"Primal Juggernaut":188244,"Deepstone Earthshaper":187969,"Flashfrost Chillweaver":188067,"Infused Whelp":187894,"Defier Draghar":187897,"Melidrussa Chillworn":188252,"Scorchling":190205,"Ashseer Flamelasher":190206,"Primalist Cinderweaver":190207,"Blazebound Destroyer":190034,"Flamegullet":197697,"Thunderhead":197698,"Kokia Blazehoof":189232,"Blazebound Firestorm":189886,"Primal Thundercloud":197509,"Storm Warrior":197982,"Tempest Channeler":198047,"High Channeler Ryvati":197535,"Erkhart Stormvein":190485,"Kyrakka":190484,"Keen-Eyed Striker":245752,"Thornclaw Gatherer":241813,"Earthwhisper Tender":241814,"Spirit of Hunger":245855,"Curious Yearling":241809,"Territorial Matriarch":241808,"The Hoardmonger":241812,"Frostfang":241874,"Frigid Mauler":241872,"Terra Rumbler":241911,"Glacial Revenant":241876,"Avatar of Determination":241869,"The Winter Squall":250478,"Sentinel of Winter":244100,"Raging Squall":244696,"Fractured Shivercore":244759,"Ruthless Totemcaller":245143,"Stormbound Mystic":245139,"Magma Totem":248666,"Grizzled Warbringer":245146,"Loyal Saberfang":245190,"Bonded Beasttamer":245145,"Loa Speaker Nanea":244889,"Volatile Totem":272074,"Nalorakk":246404,"Echo of Nalorakk":247301,"Zul'jarra":246409,"Barbed Krolusk":134616,"Sandswept Hunter":134600,"Storm Adept":134990,"Shrouded Fang":134602,"Rogue Krolusk":134617,"Sandfury Stonefist":134991,"Adderis":262530,"Aspix":262822,"Sand-Sworn Rider":134629,"Lightning Serpent":135846,"Poisonous Viper":135562,"Swarming Krolusk":264785,"Dutiful Tamer":139422,"Krolusk Matriarch":134686,"Faithless Subjugator":134364,"Brood Tender":139425,"Merektha":133384,"A Knot of Snakes":134388,"Snake":263383,"Toxic Viper":134389,"Storm Serpent":134390,"Agitated Nimbus":136076,"Static Anomaly":134691,"Imbued Stormcaller":134599,"Galvazzt":263658,"Lightning Spire":135445,"Loose Spark":139108,"Faithless Conscript":135971,"Eye of Sethraliss":240681,"Orb Watcher":135007,"Temple Disruptor":269227,"Twisted Hexxer":136250,"Corrupted Guardian":268344,"Avatar of Sethraliss":268522}};
+const SKIP = new Set(["Melee","Trash","Shoot","Bloodlust","Time Warp","Enrage","Bleed","Curse","Freedom","Purify",
+  "Implosion","Spellsteal","Counterspell","Mind Freeze","Soulstone","Anti-Magic Shell","Cleanse Toxins",
+  "Blessing of Freedom","Dispel Magic","Raise Ally","Intercession","Axe Toss","Divine Storm","Vampiric Blood",
+  "Shadow Bolt","Lightning Bolt","Frostbolt","Fireball","Charge","Flay","Gust","Burrow","Shield Bash","Whirlwind",
+  "Menag","Gunir","Grimravage","Jonart","Felstraw"]);
+function linkNames(ids) {
+  const map = new Map();
+  for (const [kind, tbl] of [["spell", ids.s || {}], ["npc", ids.n || {}]])
+    for (const [n, id] of Object.entries(tbl)) if (n.length >= 5 && !SKIP.has(n) && !map.has(n)) map.set(n, [kind, id]);
+  if (!map.size) return;
+  const esc = x => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const re = new RegExp("(^|[^\\w'-])(" + [...map.keys()].sort((a, b) => b.length - a.length).map(esc).join("|") + ")(?![\\w'-])", "g");
+  const walker = document.createTreeWalker(document.querySelector(".wrap"), NodeFilter.SHOW_TEXT, {
+    acceptNode: n => n.parentElement.closest("a,script,style,summary,.picker,.topnav,h1") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
+  for (const node of nodes) {
+    const t = node.nodeValue; re.lastIndex = 0;
+    if (!re.test(t)) continue; re.lastIndex = 0;
+    const frag = document.createDocumentFragment(); let last = 0, m;
+    while ((m = re.exec(t))) {
+      const start = m.index + m[1].length, name = m[2], [kind, id] = map.get(name);
+      frag.append(t.slice(last, start));
+      const a = document.createElement("a");
+      a.className = "wh"; a.href = `https://www.wowhead.com/${kind}=${id}`; a.target = "_blank"; a.rel = "noopener"; a.textContent = name;
+      frag.append(a); last = start + name.length;
+    }
+    frag.append(t.slice(last)); node.replaceWith(frag);
+  }
+  if (window.$WowheadPower) $WowheadPower.refreshLinks();
+}
+fetch("deaths.html").then(r => r.ok ? r.text() : Promise.reject())
+  .then(t => { const i = t.indexOf("const IDS ="); if (i < 0) throw 0; const j = t.indexOf(";", i);
+               linkNames(JSON.parse(t.slice(i + 11, j))); })
+  .catch(() => linkNames(FALLBACK_IDS));
+
+</script>
+<script>const whTooltips = {colorLinks: false, iconizeLinks: true, renameLinks: false};</script>
+<script src="https://wow.zamimg.com/js/tooltips.js"></script>
+</body></html>
