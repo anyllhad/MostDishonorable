@@ -1,0 +1,181 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trends: damage and healing by run</title>
+<style>
+body{font-family:Segoe UI,system-ui,sans-serif;background:#111418;color:#e6e6e6;margin:0;padding:24px}
+.wrap{max-width:1150px;margin:auto}
+a{color:#9ecbff}
+.topnav{margin:0 0 8px;display:flex;gap:16px;font-size:14px}
+.topnav a{text-decoration:none}.topnav a.here{color:#fff;font-weight:600}
+h1{margin:0 0 4px;font-size:26px}.sub{color:#9aa3ad}
+h2{font-size:18px;margin:28px 0 10px;border-bottom:1px solid #2a3038;padding-bottom:6px}
+.filters{background:#1b2027;border-radius:12px;padding:14px 16px;margin:18px 0;position:sticky;top:8px;z-index:5;box-shadow:0 4px 16px #0008;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end}
+.field{display:flex;flex-direction:column;gap:3px;font-size:12px;color:#9aa3ad}
+select{background:#262c35;color:#e6e6e6;border:1px solid #333b46;border-radius:8px;padding:6px 8px;min-width:120px}
+.seg{display:flex;gap:6px}
+.pill{background:#262c35;color:#e6e6e6;border:1px solid #333b46;border-radius:999px;padding:5px 12px;font-size:13px;cursor:pointer}
+.pill:hover{border-color:#5a6575}.pill.on{background:#c0392b;border-color:#c0392b;color:#fff}
+.chk{display:flex;gap:6px;align-items:center;font-size:13px;color:#e6e6e6;cursor:pointer;padding-bottom:6px}
+.card{background:#1b2027;border-radius:12px;padding:14px 16px}
+.box{position:relative;height:340px}
+.note{color:#9aa3ad;font-size:12px;margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 10px;border-bottom:1px solid #2a3038;text-align:right}
+th:first-child,td:first-child{text-align:left}
+th{color:#9aa3ad;font-weight:600;font-size:12px}
+.sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px;vertical-align:middle}
+.sw.other{background:none;border:2px dashed #8a929e;width:8px;height:8px}
+.err{background:#2b1f22;border-radius:12px;padding:14px 16px}
+</style></head><body><div class=wrap>
+<div class="topnav"><a href="index.html">Mythic+ report</a><a href="deaths.html">Death Recap</a><a href="guides.html">Strategy Guides</a><a class="here" href="trends.html">Trends</a></div>
+<h1>Trends</h1>
+<div class=sub id=sub>Damage and healing for each player across recent runs</div>
+
+<div class=filters>
+ <label class=field><span>Runs</span><select id=f-n>
+  <option value=5>Last 5</option><option value=10 selected>Last 10</option><option value=20>Last 20</option>
+  <option value=30>Last 30</option><option value=50>Last 50</option><option value=0>All</option></select></label>
+ <label class=field><span>Dungeon</span><select id=f-dg><option value="">All dungeons</option></select></label>
+ <div class=field><span>Show</span><div class=seg>
+  <button class="pill on" data-m="ps">Per second</button><button class="pill" data-m="tot">Total</button></div></div>
+ <label class=chk><input type=checkbox id=f-core checked> Core group runs only (3+ of the five)</label>
+ <label class=chk><input type=checkbox id=f-ab> Include abandoned keys</label>
+</div>
+
+<div id=main>
+<h2>Damage done</h2>
+<div class=card><div class=box><canvas id=c-dmg aria-label="Damage per player for each run"></canvas></div></div>
+<h2>Healing done</h2>
+<div class=card><div class=box><canvas id=c-heal aria-label="Healing per player for each run"></canvas></div></div>
+<p class=note>Oldest run on the left, newest on the right. A gap means that player wasn't in the run. Click a name in the legend to hide or show it. "Others" (dashed) is the average per player for anyone outside the core five, such as pugs and fill-ins; hover to see who. Healing doesn't count overhealing.</p>
+<h2>Averages for these runs</h2>
+<div class=card><table><thead><tr><th>Player</th><th>Runs</th><th id=h-d>Avg damage/sec</th><th id=h-db>Best damage/sec</th><th id=h-h>Avg healing/sec</th></tr></thead><tbody id=tb></tbody></table></div>
+</div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+const CORE = ["Menag","Grimravage","Jonart","Felstraw","Gunir"];
+const COLOR = {Menag:"#338ced",Grimravage:"#e76624",Jonart:"#00a888",Felstraw:"#d28e05",Gunir:"#e24d8b",Others:"#8a929e"};
+let RUNS = [], mode = "ps", charts = {};
+
+function fmt(v){
+  if (v == null) return "–";
+  if (v >= 1e9) return (v/1e9).toFixed(2)+"B";
+  if (v >= 1e6) return (v/1e6).toFixed(v >= 1e8 ? 0 : 1)+"M";
+  if (v >= 1e3) return (v/1e3).toFixed(0)+"K";
+  return Math.round(v).toString();
+}
+function mmss(ms){const s=Math.round(ms/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0");}
+
+// value for one player in one run: per second or total
+function val(run, amount){ return mode === "ps" ? amount / (run.duration/1000) : amount; }
+
+function pick(){
+  const n = +document.getElementById("f-n").value;
+  const dg = document.getElementById("f-dg").value;
+  const ab = document.getElementById("f-ab").checked;
+  const core = document.getElementById("f-core").checked;
+  let list = RUNS.filter(r => (ab || r.status !== "Abandoned") && (!dg || r.dungeon === dg) && r.duration > 0
+    && (!core || r.players.filter(p => CORE.includes(p)).length >= 3));
+  return n ? list.slice(-n) : list;
+}
+
+// one series per core player, plus "Others" (average of everyone else, names kept for the tooltip)
+function series(runs, key){
+  const out = {};
+  for (const p of CORE) out[p] = runs.map(r => { const e = (r[key]||[]).find(x => x.player === p); return e ? val(r, e.amount) : null; });
+  const otherNames = [];
+  out.Others = runs.map(r => {
+    const es = (r[key]||[]).filter(x => !CORE.includes(x.player));
+    otherNames.push(es.map(x => x.player + " (" + x.spec + ")"));
+    return es.length ? es.reduce((a,x) => a + val(r, x.amount), 0) / es.length : null;   // average per player
+  });
+  return {out, otherNames};
+}
+
+function draw(id, runs, key){
+  const {out, otherNames} = series(runs, key);
+  const labels = runs.map(r => [r.dungeon + " +" + r.level, r.date.slice(5,10).replace("-","/")]);
+  const datasets = Object.keys(out).filter(p => out[p].some(v => v != null)).map(p => ({
+    label: p, data: out[p], borderColor: COLOR[p], backgroundColor: COLOR[p],
+    borderWidth: 2, pointRadius: 4, pointHoverRadius: 6, pointBorderColor: "#1b2027", pointBorderWidth: 2,
+    borderDash: p === "Others" ? [6,4] : [], spanGaps: false, tension: 0.15
+  }));
+  if (charts[id]) charts[id].destroy();
+  charts[id] = new Chart(document.getElementById(id), {
+    type: "line", data: {labels, datasets},
+    options: {
+      maintainAspectRatio: false, animation: false,
+      interaction: {mode: "index", intersect: false},
+      scales: {
+        x: {ticks: {color: "#9aa3ad", maxRotation: 0, autoSkip: true}, grid: {display: false}},
+        y: {beginAtZero: true, ticks: {color: "#9aa3ad", callback: v => fmt(v)}, grid: {color: "#262c35"}}
+      },
+      plugins: {
+        legend: {labels: {color: "#e6e6e6", usePointStyle: true, pointStyle: "circle", boxWidth: 8, boxHeight: 8}},
+        tooltip: {
+          backgroundColor: "#0d1014", borderColor: "#333b46", borderWidth: 1, padding: 10,
+          itemSort: (a,b) => b.parsed.y - a.parsed.y,
+          callbacks: {
+            title: items => { const r = runs[items[0].dataIndex]; return r.dungeon + " +" + r.level + " · " + r.date; },
+            afterTitle: items => { const r = runs[items[0].dataIndex]; return r.status + " · " + mmss(r.duration) + (r.par ? " / " + mmss(r.par) : ""); },
+            label: c => {
+              const name = c.dataset.label === "Others" ? "Others (avg): " + otherNames[c.dataIndex].join(", ") : c.dataset.label;
+              return " " + name + "  " + fmt(c.parsed.y) + (mode === "ps" ? "/s" : "");
+            }
+          }
+        }
+      }
+    }
+  });
+}
+
+function table(runs){
+  const ps = (r, a) => a / (r.duration/1000);
+  const rows = CORE.map(p => {
+    const mine = runs.filter(r => r.players.includes(p));
+    const d = mine.map(r => { const e = r.dmg.find(x => x.player === p); return e ? ps(r, e.amount) : null; }).filter(v => v != null);
+    const h = mine.map(r => { const e = r.heal.find(x => x.player === p); return e ? ps(r, e.amount) : null; }).filter(v => v != null);
+    const avg = a => a.length ? a.reduce((x,y) => x+y, 0) / a.length : null;
+    return {p, n: mine.length, d: avg(d), db: d.length ? Math.max(...d) : null, h: avg(h)};
+  });
+  document.getElementById("tb").innerHTML = rows.map(r =>
+    `<tr><td><span class=sw style="background:${COLOR[r.p]}"></span>${r.p}</td><td>${r.n}</td><td>${fmt(r.d)}</td><td>${fmt(r.db)}</td><td>${fmt(r.h)}</td></tr>`).join("");
+}
+
+function render(){
+  const runs = pick();
+  document.getElementById("sub").textContent = runs.length
+    ? `Damage and healing for each player · ${runs.length} run${runs.length === 1 ? "" : "s"}, ${runs[0].date.slice(0,10)} to ${runs[runs.length-1].date.slice(0,10)}`
+    : "No runs match these filters";
+  draw("c-dmg", runs, "dmg");
+  draw("c-heal", runs, "heal");
+  table(runs);
+}
+
+// The run data lives in index.html (rebuilt by mplus_local.py), so read it from there
+fetch("index.html", {cache: "no-store"}).then(r => r.text()).then(html => {
+  const i = html.indexOf("const RUNS = ");
+  if (i < 0) throw new Error("couldn't find the run data in index.html");
+  const j = html.indexOf("\n", i);
+  RUNS = JSON.parse(html.slice(i + 13, j).trim().replace(/;$/, ""));
+  RUNS.sort((a,b) => a.id - b.id);
+  const dgs = [...new Set(RUNS.map(r => r.dungeon))].sort();
+  document.getElementById("f-dg").insertAdjacentHTML("beforeend", dgs.map(d => `<option>${d}</option>`).join(""));
+  render();
+}).catch(e => {
+  document.getElementById("main").innerHTML = `<div class=err>Couldn't load the runs: ${e.message}. This page reads index.html, so it has to be opened from the website (or a local web server), not by double-clicking the file.</div>`;
+});
+
+document.getElementById("f-n").onchange = render;
+document.getElementById("f-dg").onchange = render;
+document.getElementById("f-ab").onchange = render;
+document.getElementById("f-core").onchange = render;
+document.querySelectorAll(".seg .pill").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".seg .pill").forEach(x => x.classList.toggle("on", x === b));
+  mode = b.dataset.m;
+  render();
+});
+</script>
+</body></html>
