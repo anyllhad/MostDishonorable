@@ -388,121 +388,54 @@ def merge_report_runs(runs, index_path):
 
 
 LINK_MARK = "<!--death-recap-link-->"     # first version: one button
-OLD_NAV_MARKS = ["<!--site-nav-v2-->", "<!--site-nav-v3-->"]   # big colored buttons
-LAYOUT_MARK = "<!--site-layout-v4-->"     # current version: top menu + tabs
-LAYOUT_END = "<!--site-layout-v4-end-->"
-
-LAYOUT_TOP = LAYOUT_MARK + """<style>
-.topnav{margin:0 0 8px;display:flex;gap:16px;font-size:14px}
-.topnav a{text-decoration:none;color:#9ecbff}.topnav a.here{color:#fff;font-weight:600}
-.tabbar{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0 4px;border-bottom:1px solid #2a3038;padding-bottom:10px}
-.tabbar button{background:#262c35;color:#e6e6e6;border:1px solid #333b46;border-radius:999px;padding:6px 14px;font-size:14px;cursor:pointer}
-.tabbar button:hover{border-color:#5a6575}.tabbar button.on{background:#c0392b;border-color:#c0392b;color:#fff}
-.tabpanel>h2:first-child,.tabpanel>.grid:first-child h2{margin-top:14px}
-.morebtn{background:none;border:1px solid #333b46;color:#9ecbff;border-radius:8px;padding:6px 10px;cursor:pointer;font-size:13px}
-.filters.compact .field.more:not(:has(select.active)){display:none}
-</style><div class="topnav"><a class="here" href="index.html">Mythic+ report</a><a href="deaths.html">Death Recap</a><a href="guides.html">Strategy Guides</a><a href="trends.html">Trends</a></div>
-"""
-
-LAYOUT_SCRIPT = """<script>
-(function () {
-  // Split the long report into tabs. Sections keep their ids, so the report's own code still fills them.
-  const wrap = document.querySelector('.wrap'), tiles = document.getElementById('tiles');
-  if (!wrap || !tiles) return;
-  const TABS = [['overview', 'Overview'], ['deaths', 'Deaths'], ['output', 'Damage & healing'],
-                ['taken', 'Damage taken'], ['kicks', 'Interrupts'], ['runs', 'Runs']];
-  const RULES = [[/highest keys|boss kills/i, 'overview'], [/who dies|deadliest|deaths per run/i, 'deaths'],
-                 [/damage done|healing done|biggest/i, 'output'], [/damage taken|avoidable/i, 'taken'],
-                 [/interrupts/i, 'kicks'], [/^runs/i, 'runs']];
-  const bar = document.createElement('div'); bar.className = 'tabbar';
-  const panels = {};
-  TABS.forEach(([id, name]) => {
-    const b = document.createElement('button'); b.textContent = name; b.dataset.tab = id;
-    b.onclick = () => show(id, true); bar.appendChild(b);
-    const p = document.createElement('div'); p.className = 'tabpanel'; p.dataset.tab = id; p.hidden = true; panels[id] = p;
-  });
-  const rest = []; let seen = false;
-  for (const el of [...wrap.children]) { if (seen) rest.push(el); if (el === tiles) seen = true; }
-  let cur = null;
-  for (const el of rest) {
-    if (el.tagName === 'SCRIPT') continue;
-    const h = el.matches('h2') ? el : el.querySelector(':scope > div > h2, :scope > h2');
-    if (h) { const rule = RULES.find(([re]) => re.test(h.textContent.trim())); if (rule) cur = rule[1]; }
-    if (cur) panels[cur].appendChild(el);
-  }
-  tiles.after(bar);
-  let last = bar;
-  TABS.forEach(([id]) => { last.after(panels[id]); last = panels[id]; });
-  function show(id, remember) {
-    if (!panels[id]) id = 'overview';
-    TABS.forEach(([t]) => { panels[t].hidden = t !== id; });
-    bar.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.tab === id));
-    if (remember) { history.replaceState(null, '', '#' + id); try { localStorage.setItem('mplus_tab', id); } catch (e) {} }
-  }
-  let start = location.hash.slice(1);
-  if (!panels[start]) { try { start = localStorage.getItem('mplus_tab') || 'overview'; } catch (e) { start = 'overview'; } }
-  show(start, false);
-  // "Click to open that run" jumps to the Runs tab first
-  const jump = Element.prototype.scrollIntoView;
-  Element.prototype.scrollIntoView = function (...a) {
-    const p = this.closest && this.closest('.tabpanel');
-    if (p && p.hidden) show(p.dataset.tab, true);
-    return jump.apply(this, a);
-  };
-  // Tuck the less-used filters behind "More filters" (a filter that's in use always stays visible)
-  const filters = document.querySelector('.filters'), grid = filters && filters.querySelector('.fgrid');
-  if (grid) {
-    ['f-status', 'f-best', 'f-min', 'f-max', 'f-victim', 'f-killer'].forEach(id => {
-      const f = document.getElementById(id); const lab = f && f.closest('.field'); if (lab) lab.classList.add('more');
-    });
-    filters.classList.add('compact');
-    const box = document.createElement('div'); box.className = 'field'; box.innerHTML = '<span>&nbsp;</span>';
-    const btn = document.createElement('button'); btn.className = 'morebtn'; btn.textContent = 'More filters \\u25be';
-    btn.onclick = () => { const c = filters.classList.toggle('compact'); btn.textContent = c ? 'More filters \\u25be' : 'Fewer filters \\u25b4'; };
-    box.appendChild(btn);
-    const reset = document.getElementById('reset'); const rbox = reset && reset.closest('.field');
-    rbox ? grid.insertBefore(box, rbox) : grid.appendChild(box);
-  }
-})();
-</script>""" + LAYOUT_END + "\n"
+OLD_NAV_MARKS = ["<!--site-nav-v2-->"]      # older versions: two buttons
+NAV_MARK = "<!--site-nav-v3-->"           # current version: three buttons
 
 
 def add_link(index_path, target):
-    """Give the main report the shared top menu, tabs and tidier filters
+    """Put Death Recap and Strategy Guides buttons on the main report
     (mplus_local.py rebuilds it, so this runs every time)."""
     try:
         with open(index_path, encoding="utf-8") as fh:
             page = fh.read()
     except OSError:
-        print(f"Note: {index_path} not found, so the menu wasn't added to it.")
+        print(f"Note: {index_path} not found, so no links were added to it.")
         return
-    if LAYOUT_MARK in page:
-        print(f"{index_path} already has the menu and tabs.")
+    if NAV_MARK in page:
+        print(f"{index_path} already has the Death Recap, Strategy Guides and Trends links.")
         return
-    if LINK_MARK in page:                      # remove the old single button
+    for old in OLD_NAV_MARKS:                  # swap out an older set of buttons
+        if old in page:
+            i = page.index(old)
+            j = page.find("\n", i)
+            page = page[:i] + page[j + 1:]
+    if LINK_MARK in page:                      # swap out the old single button
         i = page.index(LINK_MARK)
         j = page.find("</a>", i) + len("</a>")
         if page[j:j + 1] == "\n":
             j += 1
         page = page[:i] + page[j:]
-    for old in OLD_NAV_MARKS:                  # remove the old big buttons
-        if old in page:
-            i = page.index(old)
-            j = page.find("\n", i)
-            page = page[:i] + page[j + 1:]
-    page = page.replace("<title>Mythic+ Death Report</title>", "<title>Mythic+ Report</title>", 1)
-    page = page.replace("<h1>Mythic+ Death Report</h1>", "<h1>Mythic+ Report</h1>", 1)
-    i = page.find("<div class=wrap>")
-    if i < 0:
-        print(f"Note: couldn't find a spot for the menu in {index_path}.")
+    btn = ('display:inline-block;margin:12px 10px 0 0;background:{bg};color:#fff;text-decoration:none;'
+           'border-radius:8px;padding:8px 14px;font-weight:600')
+    link = (NAV_MARK + '<a href="' + target + '" style="' + btn.format(bg="#c0392b") + '">'
+            'Death Recap: what killed us, and the 10 seconds before it &rarr;</a>'
+            '<a href="guides.html" style="' + btn.format(bg="#2d5d8a") + '">'
+            'Strategy Guides: +11 plans for every dungeon &rarr;</a>'
+            '<a href="trends.html" style="' + btn.format(bg="#1f7a5c") + '">'
+            'Trends: damage and healing over recent runs &rarr;</a>')
+    for anchor in ("<div class=filters>", '<div class="filters">', "</h1>"):
+        i = page.find(anchor)
+        if i >= 0:
+            if anchor == "</h1>":
+                i += len(anchor)
+            page = page[:i] + link + "\n" + page[i:]
+            break
+    else:
+        print(f"Note: couldn't find a spot for the links in {index_path}.")
         return
-    i += len("<div class=wrap>")
-    page = page[:i] + "\n" + LAYOUT_TOP + page[i:]
-    j = page.rfind("</body>")
-    page = (page[:j] + LAYOUT_SCRIPT + page[j:]) if j >= 0 else page + LAYOUT_SCRIPT
     with open(index_path, "w", encoding="utf-8") as fh:
         fh.write(page)
-    print(f"Added the top menu and tabs to {index_path}.")
+    print(f"Added the Death Recap, Strategy Guides and Trends links to {index_path}.")
 
 
 def build_html(runs, ids, out):
